@@ -41,11 +41,11 @@ jobs:
             "https://github.com/luxxuria/harvester/raw/refs/heads/main/ping_tested.txt",
             "https://github.com/histeenn/VLESS-PO-GRIBI/raw/refs/heads/main/deploy/sub.txt",
             "https://github.com/kort0881/vpn-vless-configs-russia/raw/refs/heads/main/output/vless.txt",
-            #"https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt",
             "https://github.com/FLAT447/v2ray-lists/raw/refs/heads/main/WHITE_FULL.txt",
             "https://github.com/whoahaow/rjsxrd/raw/refs/heads/main/githubmirror/bypass/bypass-all.txt",
             "https://cdn.jsdelivr.net/gh/indelingDanil/MyAppVPN-subs@output/vless.txt"
           ]
+          SOURCE_URLS = ["https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt",]
           
           OUTPUT_FILE = "clash.yaml"
           TIMEOUT = 5
