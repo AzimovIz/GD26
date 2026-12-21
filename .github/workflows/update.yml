@@ -45,7 +45,7 @@ jobs:
             "https://github.com/whoahaow/rjsxrd/raw/refs/heads/main/githubmirror/bypass/bypass-all.txt",
             "https://cdn.jsdelivr.net/gh/indelingDanil/MyAppVPN-subs@output/vless.txt"
           ]
-          #SOURCE_URLS = ["https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt",]
+          SOURCE_URLS = ["https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt",]
           
           OUTPUT_FILE = "clash.yaml"
           TIMEOUT = 5
