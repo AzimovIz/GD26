@@ -1,61 +1,50 @@
-# Обновлено: 2026-12-21 23:19 UTC
-# Всего в источнике: 11220
-# Живых серверов: 5921
+# Обновлено: 2026-12-22 04:39 UTC
+# Всего в источнике: 10784
+# Живых серверов: 5896
 # Источник: 26.txt
 
 proxies:
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: dl.google.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
+  tls: true
+  sni: entry20.hagrid-connected.com
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (2)
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: dl.google.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (3)
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: dl.google.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (4)
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: dl.google.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (5)
   type: vless
   server: kx7.pythonmakemigreat.wiki
   port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn.study.golangwikito.cfd
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (3)
+  type: vless
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn.study.golangwikito.cfd
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (4)
+  type: vless
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn.study.golangwikito.cfd
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (5)
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   skip-cert-verify: true
@@ -63,8 +52,8 @@ proxies:
   sni: cdn.study.golangwikito.cfd
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (6)
   type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   skip-cert-verify: true
@@ -72,8 +61,8 @@ proxies:
   sni: cdn.study.golangwikito.cfd
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (7)
   type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   skip-cert-verify: true
@@ -81,8 +70,8 @@ proxies:
   sni: cdn.study.golangwikito.cfd
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (8)
   type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   skip-cert-verify: true
@@ -90,398 +79,434 @@ proxies:
   sni: cdn.study.golangwikito.cfd
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (9)
   type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (10)
+- name: 🇨🇿 Czechia | 🌐 [*CIDR]
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.252.189
+  port: 443
+  uuid: de31cdec-e392-0003-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (11)
+  sni: stream.comp-mir.party
+- name: 🇨🇿 Czechia | 🌐 [*CIDR] (2)
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.252.189
+  port: 443
+  uuid: de31cdec-e392-0003-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (12)
+  sni: stream.comp-mir.party
+- name: 🇨🇿 Czechia | 🌐 [*CIDR] (3)
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.252.189
+  port: 443
+  uuid: de31cdec-e392-0003-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (13)
+  sni: stream.comp-mir.party
+- name: 🇨🇿 Czechia | 🌐 | [*CIDR]
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.252.189
+  port: 443
+  uuid: de31cdec-e392-0003-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (14)
+  sni: stream.comp-mir.party
+- name: 🇫🇮 Finland [*CIDR]
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (15)
+  sni: ru-cdn.cdn-ozon.icu
+- name: 🇫🇮 Finland [*CIDR] (2)
   type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: stream.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (16)
+  sni: ru-cdn.cdn-ozon.icu
+- name: 🇫🇮 Finland [*CIDR] (3)
   type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: stream.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (17)
+  sni: ru-cdn.cdn-ozon.icu
+- name: 🇫🇮 Finland | [*CIDR]
   type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: stream.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (18)
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland | [*CIDR] (2)
   type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: stream.study.golangwikito.cfd
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (19)
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland | [*CIDR] (3)
   type: vless
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: stream.study.golangwikito.cfd
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland | [*CIDR] (4)
+  type: vless
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland | [*CIDR] (5)
+  type: vless
+  server: 168.113.255.225
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+- name: 🇩🇪 Germany [*CIDR]
+  type: vless
+  server: rmjadz.tffee.com
+  port: 443
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
+- name: 🇩🇪 Germany [*CIDR] (2)
+  type: vless
+  server: rmjadz.tffee.com
+  port: 443
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
+- name: 🇩🇪 Germany [*CIDR] (3)
+  type: vless
+  server: rmjadz.tffee.com
+  port: 443
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
+- name: 🇩🇪 Germany [*CIDR] (4)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (5)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (6)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (7)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (8)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (9)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (10)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (11)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany [*CIDR] (12)
+  type: vless
+  server: 176.108.242.8
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: stream.comp-mir.party
+- name: 🇩🇪 Germany [*CIDR] (13)
+  type: vless
+  server: 176.108.242.8
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: stream.comp-mir.party
+- name: 🇩🇪 Germany [*CIDR] (14)
+  type: vless
+  server: 176.108.242.8
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: stream.comp-mir.party
 - name: 🇩🇪 Germany | [*CIDR]
   type: vless
-  server: 179.236.41.46
+  server: 87.228.33.106
   port: 443
-  uuid: 1352bd08-2900-42f1-9908-5e798ef36aef
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: r7.kakaduet.online
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
 - name: 🇩🇪 Germany | [*CIDR] (2)
   type: vless
-  server: 179.236.41.46
+  server: 87.228.33.106
   port: 443
-  uuid: 1352bd08-2900-42f1-9908-5e798ef36aef
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: r7.kakaduet.online
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
 - name: 🇩🇪 Germany | [*CIDR] (3)
   type: vless
-  server: 179.236.41.46
+  server: 87.228.33.106
   port: 443
-  uuid: 1352bd08-2900-42f1-9908-5e798ef36aef
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: r7.kakaduet.online
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
 - name: 🇩🇪 Germany | [*CIDR] (4)
   type: vless
-  server: 179.236.41.46
+  server: rmjadz.tffee.com
   port: 443
-  uuid: 1352bd08-2900-42f1-9908-5e798ef36aef
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: r7.kakaduet.online
+  sni: rmjadz.tffee.com
+  network: ws
+  ws-opts:
+    path: /cdn/chunks/9SkueXpRPtSP
+    headers:
+      Host: rmjadz.tffee.com
 - name: 🇩🇪 Germany | [*CIDR] (5)
   type: vless
-  server: 179.236.41.46
-  port: 443
-  uuid: 1352bd08-2900-42f1-9908-5e798ef36aef
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: r7.kakaduet.online
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany | [*CIDR] (6)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany | [*CIDR] (7)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany | [*CIDR] (8)
+  type: vless
+  server: 82.147.74.6
+  port: 18443
+  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: app.ducksapi.com
+- name: 🇩🇪 Germany | [*CIDR] (9)
+  type: vless
+  server: 176.108.242.8
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: stream.comp-mir.party
 - name: 🇩🇪 Germany | 🌐 [*CIDR]
   type: vless
   server: 82.147.74.6
   port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (2)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (3)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (4)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (5)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
   uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
   sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (6)
+- name: 🇳🇬 Nigeria | 🌐 | [*CIDR]
   type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (7)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (8)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 [*CIDR] (9)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR]
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (2)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (3)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (4)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (5)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (6)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (7)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (8)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (9)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (10)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇩🇪 Germany | 🌐 | [*CIDR] (11)
-  type: vless
-  server: 82.147.74.6
-  port: 18443
-  uuid: 9e39fa14-1a40-415b-8403-8cef53603ba2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: app.ducksapi.com
-- name: 🇰🇿 Kazakhstan | 🌐 | [*CIDR]
-  type: vless
-  server: 94.228.175.24
+  server: ng-los-2-5qztqi1k.bikeloft.xyz
   port: 443
-  uuid: da10a42f-8749-4333-a115-ad495cb97660
+  uuid: 7c011300-b8b5-4beb-9b7c-875beef9e9d7
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ux5gvdg31.cachefront.site
-- name: 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (2)
+  tls: true
+  sni: ng-los-2.bikeloft.xyz
+- name: 🇳🇬 Nigeria | 🌐 | [*CIDR] (2)
   type: vless
-  server: 94.228.175.24
+  server: ng-los-2-5qztqi1k.bikeloft.xyz
   port: 443
-  uuid: da10a42f-8749-4333-a115-ad495cb97660
+  uuid: 7c011300-b8b5-4beb-9b7c-875beef9e9d7
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ux5gvdg31.cachefront.site
-- name: 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (3)
+  tls: true
+  sni: ng-los-2.bikeloft.xyz
+- name: 🇳🇬 Nigeria | 🌐 | [*CIDR] (3)
   type: vless
-  server: 94.228.175.24
+  server: ng-los-2-5qztqi1k.bikeloft.xyz
   port: 443
-  uuid: da10a42f-8749-4333-a115-ad495cb97660
+  uuid: 7c011300-b8b5-4beb-9b7c-875beef9e9d7
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: ux5gvdg31.cachefront.site
-- name: 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (4)
-  type: vless
-  server: 94.228.175.24
-  port: 443
-  uuid: da10a42f-8749-4333-a115-ad495cb97660
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: ux5gvdg31.cachefront.site
-- name: 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (5)
-  type: vless
-  server: 94.228.175.24
-  port: 443
-  uuid: da10a42f-8749-4333-a115-ad495cb97660
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: ux5gvdg31.cachefront.site
+  tls: true
+  sni: ng-los-2.bikeloft.xyz
 - name: 🇳🇴 Norway [*CIDR]
   type: vless
   server: 176.108.243.97
@@ -542,7 +567,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: 🇳🇴 Norway | [*CIDR]
+- name: 🇳🇴 Norway [*CIDR] (6)
   type: vless
   server: 176.108.243.97
   port: 9881
@@ -554,257 +579,178 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway [*CIDR] (7)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway [*CIDR] (8)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway [*CIDR] (9)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway [*CIDR] (10)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇨🇭 Switzerland | 🌐 | [*CIDR]
+  type: vless
+  server: ch-zrh-3-5qztqi1k.blook.rs
+  port: 443
+  uuid: 76423c8b-2a94-4061-a9b7-1395c4596943
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: ch-zrh-3.blook.rs
+- name: 🇨🇭 Switzerland | 🌐 | [*CIDR] (2)
+  type: vless
+  server: ch-zrh-3-5qztqi1k.blook.rs
+  port: 443
+  uuid: 76423c8b-2a94-4061-a9b7-1395c4596943
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: ch-zrh-3.blook.rs
+- name: 🇨🇭 Switzerland | 🌐 | [*CIDR] (3)
+  type: vless
+  server: ch-zrh-3-5qztqi1k.blook.rs
+  port: 443
+  uuid: 76423c8b-2a94-4061-a9b7-1395c4596943
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: ch-zrh-3.blook.rs
 - name: 🇳🇱 The Netherlands [*CIDR]
   type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  server: renderer-bridge-1-707.mirra.now
+  port: 443
+  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: cdn.study.golangwikito.cfd
+  tls: true
+  sni: renderer-bridge-1-707.mirra.now
+  network: grpc
+  grpc-opts:
+    grpc-service-name: VideoRenderer
 - name: 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 2c81667e-4b11-4c88-a2e0-de9a9d980abe
+  server: renderer-bridge-1-707.mirra.now
+  port: 443
+  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: kz.storage-f4a1.com
+  tls: true
+  sni: renderer-bridge-1-707.mirra.now
+  network: grpc
+  grpc-opts:
+    grpc-service-name: VideoRenderer
 - name: 🇳🇱 The Netherlands | [*CIDR] (2)
   type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 2c81667e-4b11-4c88-a2e0-de9a9d980abe
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (3)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 2c81667e-4b11-4c88-a2e0-de9a9d980abe
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (4)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 2c81667e-4b11-4c88-a2e0-de9a9d980abe
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (5)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 2c81667e-4b11-4c88-a2e0-de9a9d980abe
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (6)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 61a7b248-69a1-4aba-90c5-340d4809d09a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (7)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 61a7b248-69a1-4aba-90c5-340d4809d09a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (8)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 61a7b248-69a1-4aba-90c5-340d4809d09a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (9)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 61a7b248-69a1-4aba-90c5-340d4809d09a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (10)
-  type: vless
-  server: 95.143.190.197
-  port: 3443
-  uuid: 61a7b248-69a1-4aba-90c5-340d4809d09a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: kz.storage-f4a1.com
-- name: 🇳🇱 The Netherlands | [*CIDR] (11)
-  type: vless
-  server: 189.74.114.126
+  server: renderer-bridge-1-707.mirra.now
   port: 443
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: portal.noordeno.space
+  sni: renderer-bridge-1-707.mirra.now
   network: grpc
   grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇳🇱 The Netherlands | [*CIDR] (12)
+    grpc-service-name: VideoRenderer
+- name: 🇳🇱 The Netherlands | 🌐 [*CIDR]
   type: vless
-  server: 189.74.114.126
+  server: 46.173.18.211
   port: 443
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: portal.noordeno.space
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇳🇱 The Netherlands | [*CIDR] (13)
+  sni: video-cache.stream-book.com
+- name: 🇳🇱 The Netherlands | 🌐 | [*CIDR]
   type: vless
-  server: 189.74.114.126
+  server: 46.173.18.211
   port: 443
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: portal.noordeno.space
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇳🇱 The Netherlands | [*CIDR] (14)
-  type: vless
-  server: 189.74.114.126
-  port: 443
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: portal.noordeno.space
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇳🇱 The Netherlands | [*CIDR] (15)
-  type: vless
-  server: 189.74.114.126
-  port: 443
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: portal.noordeno.space
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: 🇳🇱 The Netherlands | [*CIDR] (16)
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: 🇳🇱 The Netherlands | [*CIDR] (17)
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: 🇳🇱 The Netherlands | [*CIDR] (18)
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: 🇳🇱 The Netherlands | [*CIDR] (19)
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cdn.study.golangwikito.cfd
-- name: 🇹🇷 Turkey [*CIDR]
-  type: vless
-  server: tr-ist-11-5qztqi1k.blook.network
-  port: 443
-  uuid: 81b0ed77-97dd-4358-949f-f0db0c18920a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: tr-ist-11.blook.network
-- name: 🇹🇷 Turkey | [*CIDR]
-  type: vless
-  server: tr-ist-11-5qztqi1k.blook.network
-  port: 443
-  uuid: 81b0ed77-97dd-4358-949f-f0db0c18920a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: tr-ist-11.blook.network
-- name: 🇹🇷 Turkey | [*CIDR] (2)
-  type: vless
-  server: tr-ist-11-5qztqi1k.blook.network
-  port: 443
-  uuid: 81b0ed77-97dd-4358-949f-f0db0c18920a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: tr-ist-11.blook.network
-- name: 🇹🇷 Turkey | [*CIDR] (3)
-  type: vless
-  server: tr-ist-11-5qztqi1k.blook.network
-  port: 443
-  uuid: 81b0ed77-97dd-4358-949f-f0db0c18920a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: tr-ist-11.blook.network
-- name: 🇹🇷 Turkey | [*CIDR] (4)
-  type: vless
-  server: tr-ist-11-5qztqi1k.blook.network
-  port: 443
-  uuid: 81b0ed77-97dd-4358-949f-f0db0c18920a
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: tr-ist-11.blook.network
+  sni: video-cache.stream-book.com
 - name: 🇺🇸 United States [*CIDR]
+  type: vless
+  server: 153.80.254.27
+  port: 22260
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: 39fa1bx.nl28.kettlemoor.icu
+- name: 🇺🇸 United States [*CIDR] (2)
+  type: vless
+  server: 176.108.244.50
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: usa1.nfnpx.online
+- name: 🇺🇸 United States [*CIDR] (3)
+  type: vless
+  server: 176.108.244.50
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: usa1.nfnpx.online
+- name: 🇺🇸 United States [*CIDR] (4)
+  type: vless
+  server: 176.108.244.50
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: usa1.nfnpx.online
+- name: 🇺🇸 United States [*CIDR] (5)
   type: vless
   server: 176.108.244.50
   port: 443
@@ -815,40 +761,306 @@ proxies:
   sni: usa1.nfnpx.online
 - name: 🇺🇸 United States | [*CIDR]
   type: vless
-  server: 176.108.244.50
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  server: 153.80.254.27
+  port: 22260
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: usa1.nfnpx.online
+  sni: 39fa1bx.nl28.kettlemoor.icu
 - name: 🇺🇸 United States | [*CIDR] (2)
   type: vless
-  server: 176.108.244.50
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  server: 153.80.254.27
+  port: 22260
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: usa1.nfnpx.online
+  sni: 39fa1bx.nl28.kettlemoor.icu
 - name: 🇺🇸 United States | [*CIDR] (3)
   type: vless
-  server: 176.108.244.50
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  server: 153.80.254.27
+  port: 22981
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: usa1.nfnpx.online
+  sni: 494bbfx.de38.lindqvist.icu
 - name: 🇺🇸 United States | [*CIDR] (4)
   type: vless
-  server: 176.108.244.50
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  server: 153.80.254.27
+  port: 22981
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: usa1.nfnpx.online
+  sni: 494bbfx.de38.lindqvist.icu
+- name: 🇺🇸 United States | [*CIDR] (5)
+  type: vless
+  server: 153.80.254.27
+  port: 22981
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: 494bbfx.de38.lindqvist.icu
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]
+  type: vless
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: entry20.hagrid-connected.com
+- name: 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR] (2)
+  type: vless
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: entry20.hagrid-connected.com
+- name: 🇷🇺 Russia [*CIDR]
+  type: vless
+  server: 176.108.249.160
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: io.ozone.ru
+- name: 🇷🇺 Russia | [*CIDR]
+  type: vless
+  server: 176.108.249.160
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: io.ozone.ru
+- name: 🇷🇺 Russia | [*CIDR] (2)
+  type: vless
+  server: 176.108.249.160
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: io.ozone.ru
+- name: 🇷🇺 Russia | 🌐 [*CIDR]
+  type: vless
+  server: nodeflex.gazzz.site
+  port: 443
+  uuid: 6e523a44-1303-4f8e-96e5-47c40d690747
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: nodeflex.gazzz.site
+- name: 🇷🇺 Russia | 🌐 | [*CIDR]
+  type: vless
+  server: nodeflex.gazzz.site
+  port: 443
+  uuid: 6e523a44-1303-4f8e-96e5-47c40d690747
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: nodeflex.gazzz.site
+- name: 🇷🇺 Russia | 🌐 | [*CIDR] (2)
+  type: vless
+  server: nodeflex.gazzz.site
+  port: 443
+  uuid: 6e523a44-1303-4f8e-96e5-47c40d690747
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: nodeflex.gazzz.site
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (2)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (3)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (2)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (3)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (4)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+- name: 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR]
+  type: vless
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: entry20.hagrid-connected.com
+- name: 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (2)
+  type: vless
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: entry20.hagrid-connected.com
+- name: 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (3)
+  type: vless
+  server: 153.79.180.173
+  port: 443
+  uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: entry20.hagrid-connected.com
+- name: NO GEO [*CIDR]
+  type: vless
+  server: 46.173.18.211
+  port: 443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: video-cache.stream-book.com
+- name: NO GEO [*CIDR] (2)
+  type: vless
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cdn.study.golangwikito.cfd
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   type: vless
   server: u1.000000805.kdns.fr
@@ -7339,7 +7551,130 @@ proxies:
   encryption: none
   tls: true
   sni: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-- name: 🎃95@oneclickvpnkeys
+- name: 🇫🇮 Finland [*CIDR] (4)
+  type: vless
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland [*CIDR] (5)
+  type: vless
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland [*CIDR] (6)
+  type: vless
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇫🇮 Finland | [*CIDR] (6)
+  type: vless
+  server: 168.113.255.225
+  port: 2443
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: ru-cdn.cdn-ozon.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-service
+- name: 🇳🇴 Norway | [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway | [*CIDR] (2)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway | [*CIDR] (3)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway | [*CIDR] (4)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇴 Norway | [*CIDR] (5)
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: dl.google.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR] (2)
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: byyzz.pages.dev
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
   type: vless
   server: 45.144.112.55
   port: 443
@@ -7348,7 +7683,72 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: yahoo.com
-- name: '[151308]'
+- name: lrnbymaa
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 'Channel : @Daily_Configs'
+  type: vless
+  server: 191.217.215.186
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: 191.217.215.186
+- name: ⛳39@oneclickvpnkeys
+  type: vless
+  server: 185.164.175.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🇩🇪 @NamiraConfigs
+  type: vless
+  server: 191.217.215.186
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: 191.217.215.186
+- name: '@FarazV2ray'
+  type: vless
+  server: 185.164.175.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🔺39@oneclickvpnkeys
+  type: vless
+  server: 217.216.246.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 'Channel : @Daily_Configs '
+  type: vless
+  server: 91.98.98.152
+  port: 443
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.asus.com
+- name: Tel@V2rayng_Fast 🇮🇹
   type: vless
   server: 45.144.112.55
   port: 443
@@ -7366,75 +7766,33 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: ⛳41@oneclickvpnkeys
+- name: 🧭8@oneclickvpnkeys
   type: vless
-  server: 79.127.141.110
+  server: 217.216.243.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
+- name: '@flyv2ray'
   type: vless
-  server: 217.217.212.43
+  server: 185.164.175.70
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: 🔰 @prrofile_purple (تلگرام)
+- name: YFZ 814 @Outline_Vpn
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 45.145.56.78
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: ✅@vmessprotocol
-  type: vless
-  server: 217.217.212.43
+  server: 217.216.246.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: 'Channel : @Daily_Configs'
-  type: vless
-  server: 191.217.215.186
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 191.217.215.186
-- name: 🇩🇪 @NamiraConfigs
-  type: vless
-  server: 191.217.215.186
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 191.217.215.186
-- name: 'Channel : @Daily_Configs '
-  type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.asus.com
 - name: YFZ 806 @Outline_Vpn
   type: vless
   server: 178.208.186.7
@@ -7453,53 +7811,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: ✅@vmessprotocol (2)
-  type: vless
-  server: 79.127.141.110
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: ⛳39@oneclickvpnkeys
-  type: vless
-  server: 185.164.175.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: ✅@vmessprotocol (3)
-  type: vless
-  server: 158.173.196.71
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🔺39@oneclickvpnkeys
-  type: vless
-  server: 217.216.246.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🚦8@oneclickvpnkeys
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: kuruish.org
-- name: 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
+- name: '[151308]'
   type: vless
   server: 45.144.112.55
   port: 443
@@ -7508,25 +7820,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: yahoo.com
-- name: Tel@V2rayng_Fast 🇮🇹
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: yahoo.com
-- name: lrnbymaa
-  type: vless
-  server: 79.127.141.110
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 'Channel : @Daily_Configs (2)'
+- name: ✅@vmessprotocol
   type: vless
   server: 79.127.141.110
   port: 52014
@@ -7545,6 +7839,24 @@ proxies:
   encryption: none
   tls: true
   sni: hy.cksurge.ir
+- name: کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: ⛳41@oneclickvpnkeys
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
 - name: YFZ 770 @Outline_Vpn
   type: vless
   server: 91.98.98.152
@@ -7554,9 +7866,64 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: www.asus.com
-- name: 🇺🇸 @NamiraConfigs
+- name: 'Channel : @Daily_Configs  (2)'
   type: vless
-  server: 217.216.243.7
+  server: 185.164.175.134
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: ✅@vmessprotocol (2)
+  type: vless
+  server: 45.144.112.55
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: yahoo.com
+- name: Tel@V2rayng_Fast 🇺🇦
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🚦8@oneclickvpnkeys
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: kuruish.org
+- name: 🎃95@oneclickvpnkeys
+  type: vless
+  server: 45.144.112.55
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: yahoo.com
+- name: 'Channel : @Daily_Configs (2)'
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: ✅@vmessprotocol (3)
+  type: vless
+  server: 217.217.212.43
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -7566,6 +7933,33 @@ proxies:
 - name: ⛳36@oneclickvpnkeys
   type: vless
   server: 79.127.169.139
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🇺🇸 @NamiraConfigs
+  type: vless
+  server: 217.216.243.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🔺34@oneclickvpnkeys
+  type: vless
+  server: 158.173.198.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 'Channel : @Daily_Configs  (3)'
+  type: vless
+  server: 185.164.175.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -8399,7 +8793,7 @@ proxies:
     path: /
     headers:
       Host: 91.107.246.183
-- name: '@FarazV2ray'
+- name: '@FarazV2ray (2)'
   type: vless
   server: 91.107.246.183
   port: 443
@@ -8490,7 +8884,7 @@ proxies:
     path: /
     headers:
       Host: varzesh3.com
-- name: '@FarazV2ray (2)'
+- name: '@FarazV2ray (3)'
   type: vless
   server: london1.herfeishoo20.com
   port: 443
@@ -8559,7 +8953,7 @@ proxies:
     path: /pgcfws-d7k
     headers:
       Host: snapp.matialz.ir
-- name: 🔰 @prrofile_purple (تلگرام) (2)
+- name: 🔰 @prrofile_purple (تلگرام)
   type: vless
   server: 146.75.57.111
   port: 443
@@ -9885,7 +10279,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: tgju.org
-- name: '@FarazV2ray (3)'
+- name: '@FarazV2ray (4)'
   type: vless
   server: ww.fervian.ir
   port: 443
@@ -10020,7 +10414,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: tgju.org
-- name: '@FarazV2ray (4)'
+- name: '@FarazV2ray (5)'
   type: vless
   server: wwww.fervian.ir
   port: 443
@@ -16098,6 +16492,16 @@ proxies:
   encryption: none
   tls: true
   sni: office.net
+- name: 🔰 @prrofile_purple (تلگرام) (2)
+  type: vless
+  server: ipfaast1.kingmna.com
+  port: 443
+  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: office.net
 - name: 🔰 @prrofile_purple (تلگرام) (3)
   type: vless
   server: ipfaast1.kingmna.com
@@ -16118,16 +16522,6 @@ proxies:
   encryption: none
   tls: true
   sni: office.net
-- name: 🔰 @prrofile_purple (تلگرام) (5)
-  type: vless
-  server: ipfaast1.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: office.net
 - name: '@V2rayNPVTConfig (5)'
   type: vless
   server: ipfaast2.kingmna.com
@@ -16138,7 +16532,7 @@ proxies:
   encryption: none
   tls: true
   sni: office.net
-- name: 🔰 @prrofile_purple (تلگرام) (6)
+- name: 🔰 @prrofile_purple (تلگرام) (5)
   type: vless
   server: ipfaast2.kingmna.com
   port: 443
@@ -16178,7 +16572,7 @@ proxies:
   encryption: none
   tls: true
   sni: office.net
-- name: 🔰 @prrofile_purple (تلگرام) (7)
+- name: 🔰 @prrofile_purple (تلگرام) (6)
   type: vless
   server: ipfaast3.kingmna.com
   port: 443
@@ -16208,7 +16602,7 @@ proxies:
   encryption: none
   tls: true
   sni: office.net
-- name: 🔰 @prrofile_purple (تلگرام) (8)
+- name: 🔰 @prrofile_purple (تلگرام) (7)
   type: vless
   server: ipfaast5.kingmna.com
   port: 443
@@ -16664,7 +17058,7 @@ proxies:
   encryption: none
   tls: true
   sni: sos.zompen.ir
-- name: '@FarazV2ray (5)'
+- name: '@FarazV2ray (6)'
   type: vless
   server: sos.zompen.ir
   port: 2087
@@ -17763,7 +18157,7 @@ proxies:
     path: /vless/
     headers:
       Host: sc-thenetherlands1.09vpn.com
-- name: '@FarazV2ray (6)'
+- name: '@FarazV2ray (7)'
   type: vless
   server: sc-thenetherlands1.09vpn.com
   port: 80
@@ -19106,7 +19500,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: play.googleapis.com
-- name: '@FarazV2ray (7)'
+- name: '@FarazV2ray (8)'
   type: vless
   server: p1real5.greewebservices.ir
   port: 1270
@@ -19527,7 +19921,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (8)'
+- name: '@FarazV2ray (9)'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -19554,7 +19948,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (9)'
+- name: '@FarazV2ray (10)'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -19617,7 +20011,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (10)'
+- name: '@FarazV2ray (11)'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -19635,7 +20029,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (11)'
+- name: '@FarazV2ray (12)'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -19698,7 +20092,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: Tel@V2rayng_Fast 🇺🇦
+- name: Tel@V2rayng_Fast 🇺🇦 (2)
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -19923,7 +20317,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (12)'
+- name: '@FarazV2ray (13)'
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -19950,7 +20344,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (13)'
+- name: '@FarazV2ray (14)'
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -20373,7 +20767,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: 🔰 @prrofile_purple (تلگرام) (9)
+- name: 🔰 @prrofile_purple (تلگرام) (8)
   type: vless
   server: 51.158.206.98
   port: 23576
@@ -20400,7 +20794,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (14)'
+- name: '@FarazV2ray (15)'
   type: vless
   server: 62.210.91.10
   port: 23576
@@ -20679,7 +21073,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: fuck.rkn
-- name: '@FarazV2ray (15)'
+- name: '@FarazV2ray (16)'
   type: vless
   server: 62.210.91.2
   port: 23576
@@ -22524,7 +22918,7 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
-- name: 🔰 @prrofile_purple (تلگرام) (10)
+- name: 🔰 @prrofile_purple (تلگرام) (9)
   type: vless
   server: 89.125.13.161
   port: 8443
@@ -22931,7 +23325,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: www.apple.com
-- name: 🔰 @prrofile_purple (تلگرام) (11)
+- name: 🔰 @prrofile_purple (تلگرام) (10)
   type: vless
   server: 199.232.78.160
   port: 443
@@ -22946,7 +23340,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (12)
+- name: 🔰 @prrofile_purple (تلگرام) (11)
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -22961,7 +23355,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (13)
+- name: 🔰 @prrofile_purple (تلگرام) (12)
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -24818,7 +25212,7 @@ proxies:
     path: /ws/644ef1dd-6fa5-678a-f92e-b749ede69529
     headers:
       Host: multipanel-production-f5dd.up.railway.app
-- name: 🔰 @prrofile_purple (تلگرام) (14)
+- name: 🔰 @prrofile_purple (تلگرام) (13)
   type: vless
   server: 146.75.59.186
   port: 443
@@ -24848,7 +25242,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (15)
+- name: 🔰 @prrofile_purple (تلگرام) (14)
   type: vless
   server: 146.75.59.186
   port: 443
@@ -24863,7 +25257,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (16)
+- name: 🔰 @prrofile_purple (تلگرام) (15)
   type: vless
   server: 199.232.78.159
   port: 443
@@ -24893,7 +25287,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (17)
+- name: 🔰 @prrofile_purple (تلگرام) (16)
   type: vless
   server: 199.232.78.159
   port: 443
@@ -24923,7 +25317,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (18)
+- name: 🔰 @prrofile_purple (تلگرام) (17)
   type: vless
   server: 199.232.78.159
   port: 443
@@ -24938,7 +25332,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (19)
+- name: 🔰 @prrofile_purple (تلگرام) (18)
   type: vless
   server: 199.232.78.160
   port: 443
@@ -24968,7 +25362,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (20)
+- name: 🔰 @prrofile_purple (تلگرام) (19)
   type: vless
   server: 199.232.78.160
   port: 443
@@ -25250,7 +25644,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (16)'
+- name: '@FarazV2ray (17)'
   type: vless
   server: 147.90.31.16
   port: 52014
@@ -26933,7 +27327,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (17)'
+- name: '@FarazV2ray (18)'
   type: vless
   server: 178.83.209.79
   port: 52014
@@ -27572,7 +27966,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (18)'
+- name: '@FarazV2ray (19)'
   type: vless
   server: 185.164.175.115
   port: 52014
@@ -27842,7 +28236,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (19)'
+- name: '@FarazV2ray (20)'
   type: vless
   server: 185.164.175.52
   port: 52014
@@ -28058,7 +28452,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (20)'
+- name: '@FarazV2ray (21)'
   type: vless
   server: 185.164.175.88
   port: 52014
@@ -28202,7 +28596,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (21)'
+- name: '@FarazV2ray (22)'
   type: vless
   server: 185.204.92.7
   port: 52014
@@ -28319,7 +28713,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (22)'
+- name: '@FarazV2ray (23)'
   type: vless
   server: 188.191.111.37
   port: 52014
@@ -28832,7 +29226,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: 🧭8@oneclickvpnkeys
+- name: 🧭8@oneclickvpnkeys (2)
   type: vless
   server: 217.216.243.7
   port: 52014
@@ -28949,7 +29343,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: YFZ 814 @Outline_Vpn
+- name: YFZ 814 @Outline_Vpn (2)
   type: vless
   server: 217.216.246.7
   port: 52014
@@ -29345,7 +29739,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (23)'
+- name: '@FarazV2ray (24)'
   type: vless
   server: 45.43.206.43
   port: 52014
@@ -30389,7 +30783,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (24)'
+- name: '@FarazV2ray (25)'
   type: vless
   server: 80.174.120.7
   port: 52014
@@ -30758,7 +31152,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (25)'
+- name: '@FarazV2ray (26)'
   type: vless
   server: 82.152.192.101
   port: 52014
@@ -32693,7 +33087,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (26)'
+- name: '@FarazV2ray (27)'
   type: vless
   server: 93.177.115.88
   port: 52014
@@ -33350,7 +33744,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: '@FarazV2ray (27)'
+- name: '@FarazV2ray (28)'
   type: vless
   server: leviko-it5711.shopingggg.ir
   port: 52014
@@ -35037,7 +35431,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: gateway.icloud.com
-- name: '@FarazV2ray (28)'
+- name: '@FarazV2ray (29)'
   type: vless
   server: clash.zehh.de5.net
   port: 443
@@ -35364,7 +35758,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 9d0812dacc59
-- name: 🔰 @prrofile_purple (تلگرام) (21)
+- name: 🔰 @prrofile_purple (تلگرام) (20)
   type: vless
   server: 146.75.59.186
   port: 443
@@ -35379,7 +35773,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (22)
+- name: 🔰 @prrofile_purple (تلگرام) (21)
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -35394,7 +35788,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (23)
+- name: 🔰 @prrofile_purple (تلگرام) (22)
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -35935,7 +36329,7 @@ proxies:
     path: /
     headers:
       Host: english.havray2025.ir
-- name: 🔰 @prrofile_purple (تلگرام) (24)
+- name: 🔰 @prrofile_purple (تلگرام) (23)
   type: vless
   server: areal5.greewebservices.ir
   port: 5455
@@ -36488,7 +36882,7 @@ proxies:
     path: /vless/
     headers:
       Host: ov-germany1.09vpn.com
-- name: '@FarazV2ray (29)'
+- name: '@FarazV2ray (30)'
   type: vless
   server: ov-germany1.09vpn.com
   port: 80
@@ -36795,7 +37189,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: curly-waterfall-509e-ppal03.wimiba9167.workers.dev
-- name: '@FarazV2ray (30)'
+- name: '@FarazV2ray (31)'
   type: vless
   server: ci.cloudof1.ir
   port: 2053
@@ -37678,7 +38072,7 @@ proxies:
     path: /
     headers:
       Host: 74m6p37e.easyiran.org
-- name: 🔰 @prrofile_purple (تلگرام) (25)
+- name: 🔰 @prrofile_purple (تلگرام) (24)
   type: vless
   server: 199.232.78.159
   port: 443
@@ -38261,7 +38655,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: gateway.icloud.com
-- name: '@FarazV2ray (31)'
+- name: '@FarazV2ray (32)'
   type: vless
   server: 185.53.143.115
   port: 24491
@@ -38314,7 +38708,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: blog.worldoftanks.eu
-- name: '@FarazV2ray (32)'
+- name: '@FarazV2ray (33)'
   type: vless
   server: ipfast.kingmna.com
   port: 443
@@ -39120,7 +39514,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🔰 @prrofile_purple (تلگرام) (26)
+- name: 🔰 @prrofile_purple (تلگرام) (25)
   type: vless
   server: 89.110.64.15
   port: 443
@@ -39218,7 +39612,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: www.amazon.com
-- name: 🔰 @prrofile_purple (تلگرام) (27)
+- name: 🔰 @prrofile_purple (تلگرام) (26)
   type: vless
   server: 132.243.242.115
   port: 9543
@@ -39382,7 +39776,7 @@ proxies:
   encryption: none
   tls: true
   sni: wdefrer.iddns.ir
-- name: 🔰 @prrofile_purple (تلگرام) (28)
+- name: 🔰 @prrofile_purple (تلگرام) (27)
   type: vless
   server: ytsdnol.localip.ir
   port: 2087
@@ -40277,7 +40671,7 @@ proxies:
     path: /
     headers:
       Host: uk.safebridge.ir
-- name: '@FarazV2ray (33)'
+- name: '@FarazV2ray (34)'
   type: vless
   server: api2.safebridge.ir
   port: 8443
@@ -41870,7 +42264,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: ads.x5.ru
-- name: 🔰 @prrofile_purple (تلگرام) (29)
+- name: 🔰 @prrofile_purple (تلگرام) (28)
   type: vless
   server: tg.riotvpn.eu
   port: 443
@@ -41940,7 +42334,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: www.google.com
-- name: 🔰 @prrofile_purple (تلگرام) (30)
+- name: 🔰 @prrofile_purple (تلگرام) (29)
   type: vless
   server: 84.32.209.118
   port: 443
@@ -43622,7 +44016,7 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (31)
+- name: 🔰 @prrofile_purple (تلگرام) (30)
   type: vless
   server: 146.75.59.186
   port: 443
@@ -44117,7 +44511,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: addons.mozilla.org
-- name: 🔰 @prrofile_purple (تلگرام) (32)
+- name: 🔰 @prrofile_purple (تلگرام) (31)
   type: vless
   server: vip.black-tuunel.shop
   port: 10443
@@ -44150,7 +44544,7 @@ proxies:
     path: /Black-tunnel
     headers:
       Host: vip.black-tuunel.shop
-- name: 🔰 @prrofile_purple (تلگرام) (33)
+- name: 🔰 @prrofile_purple (تلگرام) (32)
   type: vless
   server: vip.black-tuunel.shop
   port: 443
@@ -44352,7 +44746,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: tajomk.co.uk
-- name: '@FarazV2ray (34)'
+- name: '@FarazV2ray (35)'
   type: vless
   server: tajomk.co.uk
   port: 2083
@@ -44488,7 +44882,7 @@ proxies:
   encryption: none
   tls: true
   sni: irvn1.pingyab.ir
-- name: 🔰 @prrofile_purple (تلگرام) (34)
+- name: 🔰 @prrofile_purple (تلگرام) (33)
   type: vless
   server: 146.75.57.238
   port: 443
@@ -44498,7 +44892,7 @@ proxies:
   encryption: none
   tls: true
   sni: cdn.akamai.steamstatic.com
-- name: 🔰 @prrofile_purple (تلگرام) (35)
+- name: 🔰 @prrofile_purple (تلگرام) (34)
   type: vless
   server: 199.232.20.113
   port: 443
@@ -47007,7 +47401,7 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: '@FarazV2ray (35)'
+- name: '@FarazV2ray (36)'
   type: vless
   server: 172.64.150.13
   port: 2083
@@ -47247,7 +47641,7 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: '@FarazV2ray (36)'
+- name: '@FarazV2ray (37)'
   type: vless
   server: 188.114.99.137
   port: 2083
@@ -47427,7 +47821,7 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: '@FarazV2ray (37)'
+- name: '@FarazV2ray (38)'
   type: vless
   server: 45.131.4.255
   port: 2083
@@ -49864,7 +50258,7 @@ proxies:
     path: /ef76a487a3a6a1fb?ed=2560
     headers:
       Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-- name: 🔰 @prrofile_purple (تلگرام) (36)
+- name: 🔰 @prrofile_purple (تلگرام) (35)
   type: vless
   server: 146.75.59.186
   port: 443
@@ -49879,7 +50273,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (37)
+- name: 🔰 @prrofile_purple (تلگرام) (36)
   type: vless
   server: 199.232.78.159
   port: 443
@@ -49894,7 +50288,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (38)
+- name: 🔰 @prrofile_purple (تلگرام) (37)
   type: vless
   server: 199.232.78.160
   port: 443
@@ -49909,7 +50303,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) (39)
+- name: 🔰 @prrofile_purple (تلگرام) (38)
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -51409,7 +51803,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: jolly-fog-9e08-ppal03.revog68198.workers.dev
-- name: 🔰 @prrofile_purple (تلگرام) (40)
+- name: 🔰 @prrofile_purple (تلگرام) (39)
   type: vless
   server: tun2.w-ert.org
   port: 40285
@@ -51681,7 +52075,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: yahoo.com
-- name: 🔰 @prrofile_purple (تلگرام) (41)
+- name: 🔰 @prrofile_purple (تلگرام) (40)
   type: vless
   server: 169.40.42.104
   port: 443
@@ -51861,7 +52255,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: yahoo.com
-- name: 🔰 @prrofile_purple (تلگرام) (42)
+- name: 🔰 @prrofile_purple (تلگرام) (41)
   type: vless
   server: leviko-us2858.shopingggg.ir
   port: 443
@@ -52341,7 +52735,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: dubai-cdn-keno.keno.su
-- name: 🔰 @prrofile_purple (تلگرام) (43)
+- name: 🔰 @prrofile_purple (تلگرام) (42)
   type: vless
   server: 95.216.182.174
   port: 443
@@ -53122,7 +53516,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: deepl.com
-- name: 🔰 @prrofile_purple (تلگرام) (44)
+- name: 🔰 @prrofile_purple (تلگرام) (43)
   type: vless
   server: render.com
   port: 443
@@ -54373,7 +54767,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 08d7df2d29ab
-- name: 🔰 @prrofile_purple (تلگرام) (45)
+- name: 🔰 @prrofile_purple (تلگرام) (44)
   type: vless
   server: 201.58.178.197
   port: 443
@@ -56084,7 +56478,7 @@ proxies:
     path: /ss
     headers:
       Host: botw.ircloud.space
-- name: '@FarazV2ray (38)'
+- name: '@FarazV2ray (39)'
   type: vless
   server: bsay.de
   port: 443
@@ -56654,7 +57048,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: test.bridge.anti-zapret.com
-- name: 🔰 @prrofile_purple (تلگرام) (46)
+- name: 🔰 @prrofile_purple (تلگرام) (45)
   type: vless
   server: tpaa.sublinkplas.ir
   port: 12190
@@ -59884,14 +60278,131 @@ proxies:
     grpc-service-name: '@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN,@Everyday_VPN'
 - name: 美国+CloudFlare节点
   type: vless
-  server: n9.x99999999x-s.kdns.fr
+  server: u9.0k0.ccwu.cc
   port: 443
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
   udp: true
   skip-cert-verify: true
   encryption: none
   tls: true
-  sni: n9.x99999999x-s.kdns.fr
+  sni: u9.0k0.ccwu.cc
+- name: 美国+CloudFlare节点 (2)
+  type: vless
+  server: 172.64.152.9
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+- name: 美国+CloudFlare节点 (3)
+  type: vless
+  server: 162.159.158.179
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: iok990.pages.dev
+  network: ws
+  ws-opts:
+    path: /%2F
+    headers:
+      Host: iok990.pages.dev
+- name: 美国+CloudFlare节点 (4)
+  type: vless
+  server: www.getlucky.com
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: vp60.cc.cd
+  network: ws
+  ws-opts:
+    path: /Telegram🇨🇳+@WangCai2
+    headers:
+      Host: vp60.cc.cd
+- name: 美国+CloudFlare节点 (5)
+  type: vless
+  server: cf.130519.xyz
+  port: 443
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: cf-1rm.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cf-1rm.pages.dev
+- name: 英国+V2CROSS.COM
+  type: vless
+  server: a5f590g.nl15.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: a5f590g.nl15.hopnode.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
+- name: 美国+CloudFlare节点 (6)
+  type: vless
+  server: 172.67.68.197
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: hhh-73a.pages.dev
+  network: ws
+  ws-opts:
+    path: /about/discuss/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 美国+CloudFlare节点 (7)
+  type: vless
+  server: 172.67.163.209
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: alphefedo7865.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 172.67.163.209
+- name: 美国+CloudFlare节点 (8)
+  type: vless
+  server: 104.16.218.131
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
 - name: 美国+Muskingum+College
   type: vless
   server: 143.246.202.102
@@ -59902,25 +60413,6 @@ proxies:
   encryption: none
   tls: true
   sni: ch2.skskks.top
-- name: 美国+CloudFlare节点 (2)
-  type: vless
-  server: u9.0k0.ccwu.cc
-  port: 443
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: u9.0k0.ccwu.cc
-- name: 美国+V2CROSS.COM
-  type: vless
-  server: 170.62.194.101
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: anytype.io
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -60834,659 +61326,24 @@ proxies:
   encryption: none
   tls: true
   sni: swdist.apple.com
-- name: 🇨🇦[www.v2nodes.com] vless-CA-1... (2)
+- name: 🇦🇱 AL_37
   type: vless
-  server: 178.93.212.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇸🇬[www.v2nodes.com] vless-SG
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1 (2)'
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: www.cloudflare.com
-- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  type: vless
-  server: 170.62.194.104
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: anytype.io
-- name: 🇪🇸[www.v2nodes.com] vless-ES-1...
-  type: vless
-  server: 93.177.115.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇳🇱NL_1|2.0MB/s
-  type: vless
-  server: 187.55.160.9
-  port: 443
-  uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: alder-fen.cdn.cachefleet.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-- name: 🇬🇧[www.v2nodes.com] vless-GB-1...
-  type: vless
-  server: 176.126.194.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2 (2)'
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #3'
-  type: vless
-  server: 130.12.242.106
-  port: 443
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: deepl.com
-- name: 🏳[www.v2nodes.com] vless- (2)
-  type: vless
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/wsfp=chrome
-    headers:
-      Host: uk1.connectsuite.org
-- name: '🇨🇳 CN_231 #1'
-  type: vless
-  server: 08027.sdwan.digitaldashcloud.com
-  port: 5457
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: api.adidas.com
-- name: 🇮🇳[www.v2nodes.com] vless-IN-1...
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇳🇱[www.v2nodes.com] vless-NL-1... (2)
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 8d3887t.nl25.h1clayd.shop
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  type: vless
-  server: 2.59.183.167
-  port: 443
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: www.samsung.com
-- name: 🇸🇪[www.v2nodes.com] vless-SE-1... (2)
-  type: vless
-  server: 151.247.88.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇸🇪 瑞典 | SWE #3'
-  type: vless
-  server: 151.247.88.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 138-124-86-230.sslip.io
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: '🏳[www.v2nodes.com] vless- #2'
-  type: vless
-  server: 173.232.182.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇩🇪 德国 | DEU #3'
-  type: vless
-  server: 64.204.147.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇺🇸US_3|1.1MB/s
-  type: vless
-  server: 173.232.182.169
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇺🇸US_14|1.8MB/s
-  type: vless
-  server: 173.232.182.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇨🇭CH_2|2.9MB/s
-  type: vless
-  server: 82.153.233.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇨🇭CH_3|1.3MB/s
-  type: vless
-  server: 82.153.233.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇩🇪DE_13|1.5MB/s
-  type: vless
-  server: 82.153.62.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇩🇪DE_14|1.2MB/s
-  type: vless
-  server: 82.153.62.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇪🇸ES_3|1.7MB/s
-  type: vless
-  server: 93.177.115.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇪🇸ES_7|1.5MB/s
-  type: vless
-  server: 93.177.115.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇳🇱NL_2|1.0MB/s (2)
-  type: vless
-  server: 188.114.98.112
-  port: 80
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: 🇳🇱NL_3|1.7MB/s
-  type: vless
-  server: 187.55.160.9
-  port: 443
-  uuid: 77eb76eb-3926-461d-93ae-1f876461a5c7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: alder-fen.cdn.cachefleet.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-- name: 🇮🇹IT_8|2.0MB/s
-  type: vless
-  server: 202.50.253.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇪🇸ES_5|2.6MB/s
-  type: vless
-  server: 93.177.115.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇸🇪SE_5|1.7MB/s
-  type: vless
-  server: 151.247.88.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇺🇸US_16|1.2MB/s
-  type: vless
-  server: u6.000000805.kdns.fr
-  port: 443
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: u6.000000805.kdns.fr
-- name: 🇨🇭CH_7|1.4MB/s
-  type: vless
-  server: 171.22.18.65
-  port: 443
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: public.external.exit51.eclipsecore.is
-- name: 🇳🇱NL_4|2.0MB/s
-  type: vless
-  server: 109.66.98.82
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: a5f590g.nl9.hopnode.icu
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: 🇺🇸US_18|2.0MB/s
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: h3.1xu.ccwu.cc
-- name: 🇨🇭CH_8|1.1MB/s
-  type: vless
-  server: public.external.exit51.eclipsecore.is
-  port: 443
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: public.external.exit51.eclipsecore.is
-- name: 🇩🇪DE_29|1.7MB/s
-  type: vless
-  server: 64.204.147.250
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇳🇱NL_5|2.3MB/s
-  type: vless
-  server: rangers-lawyer-intend-journalist.trycloudflare.com
-  port: 443
-  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: rangers-lawyer-intend-journalist.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /49d3ae2f3ff2755edf3df545fp=chrome
-    headers:
-      Host: rangers-lawyer-intend-journalist.trycloudflare.com
-- name: 🇺🇸US_20|1.0MB/s
-  type: vless
-  server: 181.36.229.212
-  port: 443
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 1.proxy2.us.ci.
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: 1.proxy2.us.ci.
-- name: 🇳🇱NL_6|1.2MB/s
-  type: vless
-  server: ba59b8x.nl26.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: ba59b8x.nl26.hopnode.icu
-- name: 🇮🇹IT_9|1.7MB/s
-  type: vless
-  server: 202.50.253.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇺🇸US_21|1.4MB/s
-  type: vless
-  server: 76.9.109.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: 🇩🇪DE_31|2.0MB/s
-  type: vless
-  server: 172.67.78.150
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: kv.074167.xyz
-  network: ws
-  ws-opts:
-    path: fp=chrome
-    headers:
-      Host: kv.074167.xyz
-- name: '🇦🇱 AL_189 #1'
-  type: vless
-  server: 3b4fabt.al1.safetunn.shop
+  server: 58b1f8x.al1.safetunn.shop
   port: 443
   uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: 3b4fabt.al1.safetunn.shop
-- name: '🇨🇦 加拿大 | CAN #1'
-  type: vless
-  server: 178.93.212.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇨🇦 加拿大 | CAN #2'
-  type: vless
-  server: 178.93.212.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇨🇦 加拿大 | CAN #4'
-  type: vless
-  server: 178.93.212.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇨🇦 加拿大 | CAN #6'
-  type: vless
-  server: 178.93.212.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇩🇪 德国 | DEU #10'
-  type: vless
-  server: f490dex.de3.brisbyne.shop
-  port: 443
-  uuid: fde98723-3d8f-49f7-a6da-2b78e6b968f2
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: f490dex.de3.brisbyne.shop
-- name: '🇩🇪 德国 | DEU #13'
-  type: vless
-  server: 151.242.31.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇮🇹 意大利 | ITA #2'
-  type: vless
-  server: 202.50.253.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇲🇽 墨西哥 | MEX #1'
-  type: vless
-  server: 151.242.20.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇸🇪 瑞典 | SWE #1'
-  type: vless
-  server: 151.247.88.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇺🇸 美国 | USA #3'
-  type: vless
-  server: 40.27.216.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇺🇸 美国 | USA #9'
-  type: vless
-  server: 188.208.51.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇺🇸 美国 | USA #13'
-  type: vless
-  server: 173.232.182.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇺🇸 美国 | USA #14'
-  type: vless
-  server: 68.67.199.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: cloudflare.com
-- name: '🇺🇸 美国 | USA #19'
-  type: vless
-  server: 84.32.54.174
-  port: 443
-  uuid: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: erast-gold.ru
-- name: 🇧🇪 比利时 | BEL
-  type: vless
-  server: 188.191.111.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
+  sni: 58b1f8x.al1.safetunn.shop
 - name: 🇨🇦 加拿大 | CAN
   type: vless
-  server: 172.67.74.177
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 178.93.212.196
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: lfk45ky1.zibayeman.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lfk45ky1.zibayeman.com
+  sni: cloudflare.com
 - name: 🇨🇭 瑞士 | CHE
   type: vless
   server: 143.246.202.102
@@ -61499,63 +61356,34 @@ proxies:
   sni: ch2.skskks.top
 - name: 🇩🇪 德国 | DEU
   type: vless
-  server: 79.174.92.101
-  port: 443
-  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: wh.ducksapi.com
-- name: 🇩🇪 德国 | DEU (2)
-  type: vless
-  server: 91.107.251.238
-  port: 443
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: 24c-48cf-8-de-d.vitaminp.ir
-- name: 🇩🇪 德国 | DEU (3)
-  type: vless
-  server: 170.62.194.104
+  server: 170.62.194.101
   port: 443
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: anytype.io
-- name: 🇩🇪 德国 | DEU (4)
+- name: 🇩🇪 德国 | DEU (2)
   type: vless
-  server: 64.204.147.52
+  server: 177.3.214.49
+  port: 443
+  uuid: 35484903-0498-47d5-ac77-696b84e06754
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: idjb.pashalloh.org
+- name: 🇩🇪 德国 | DEU (3)
+  type: vless
+  server: 64.204.147.43
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
-- name: 🇪🇪 爱沙尼亚 | EST
-  type: vless
-  server: 652d3et.ee5.h1clayd.shop
-  port: 443
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: 652d3et.ee5.h1clayd.shop
 - name: 🇬🇧 英国 | GBR
   type: vless
-  server: 149.7.16.122
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇬🇧 英国 | GBR (2)
-  type: vless
-  server: 87.83.1.7
+  server: 185.122.130.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -61563,6 +61391,37 @@ proxies:
   encryption: none
   sni: cloudflare.com
 - name: 🇭🇰 香港 | HKG
+  type: vless
+  server: 191.223.39.194
+  port: 443
+  uuid: 4bd3a280-1bc2-4999-909a-cac3ea556f32
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: www.17173.com
+- name: 🇭🇰 香港 | HKG (2)
+  type: vless
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /adac6223
+    headers:
+      Host: 156.245.236.104
+- name: 🇭🇰 香港 | HKG (3)
+  type: vless
+  server: jpaws.5560721.xyz
+  port: 50000
+  uuid: c3333bde-6e81-4326-ac69-88e465187590
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: iosapps.itunes.apple.com
+- name: 🇭🇰 香港 | HKG (4)
   type: vless
   server: 8.217.1.203
   port: 8443
@@ -61573,15 +61432,6 @@ proxies:
   sni: www.apple.com
 - name: 🇮🇹 意大利 | ITA
   type: vless
-  server: 185.164.175.152
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇮🇹 意大利 | ITA (2)
-  type: vless
   server: 202.50.253.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -61589,16 +61439,69 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: cloudflare.com
+- name: 🇯🇵 日本 | JPN
+  type: vless
+  server: jpaws.5560721.xyz
+  port: 60001
+  uuid: c3333bde-6e81-4326-ac69-88e465187590
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: tv.apple.com
+- name: 🇰🇷 韩国 | KOR
+  type: vless
+  server: jpaws.5560721.xyz
+  port: 60002
+  uuid: c3333bde-6e81-4326-ac69-88e465187590
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: iosapps.itunes.apple.com
+- name: 🇱🇹 立陶宛 | LTU
+  type: vless
+  server: 45.88.183.55
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: bdc5a0t.lt3.h1clayd.click
 - name: 🇲🇾 马来西亚 | MYS
   type: vless
   server: 104.233.251.173
   port: 443
-  uuid: 7979c208-d24f-4ec5-ba15-a2ff19501cf4
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: www.17173.com
 - name: 🇳🇱 荷兰 | NLD
+  type: vless
+  server: renderer-bridge-1-707.mirra.now
+  port: 443
+  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: renderer-bridge-1-707.mirra.now
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇳🇱 荷兰 | NLD (2)
+  type: vless
+  server: 50.7.122.235
+  port: 443
+  uuid: ddb84b5f-b727-4ff9-b852-801a2bf7c5a0
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: sxkngotn.qwbinhfywema.bid
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇳🇱 荷兰 | NLD (3)
   type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
@@ -61607,146 +61510,93 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: 5d0319t.nl7.h1clayd.click
-- name: 🇳🇱 荷兰 | NLD (2)
-  type: vless
-  server: 95.155.131.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: 🇳🇱 荷兰 | NLD (3)
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: 55661dt.nl9.hopnode.icu
-- name: 🇳🇱 荷兰 | NLD (4)
-  type: vless
-  server: 109.66.98.46
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: 15b171g.nl7.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
 - name: 🇸🇪 瑞典 | SWE
   type: vless
-  server: 144.31.179.135
-  port: 2053
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+  server: 176.108.240.151
+  port: 9871
+  uuid: 5dd0841a-7668-4e0a-a46e-1151032f4ae6
   udp: true
   skip-cert-verify: true
   encryption: none
-  sni: www.samsung.com
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: usir.vgs.net.tr
-  port: 443
-  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  tls: true
-  sni: digikala.vgs.net.tr
-- name: 🇺🇸 美国 | USA (2)
-  type: vless
-  server: 140.235.169.6
-  port: 8443
-  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: download.nvidia.com
+  sni: lamoda.ru
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇺🇸 美国 | USA (3)
+- name: 🇸🇬 新加坡 | SGP
   type: vless
-  server: 104.26.14.111
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: jpaws.5560721.xyz
+  port: 49995
+  uuid: c3333bde-6e81-4326-ac69-88e465187590
   udp: true
   skip-cert-verify: true
   encryption: none
-  tls: true
-  sni: lfk45ky1.zibayeman.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lfk45ky1.zibayeman.com
-- name: https://t.me/ForceRunVPN-🇦🇹-Vienna-562ms-Aeza Group LLC
+  sni: tv.apple.com
+- name: 🇺🇸 美国 | USA
   type: vless
-  server: 62.60.239.64
+  server: 137.175.6.46
   port: 443
-  uuid: 8be01479-c393-53a3-aa52-2793f97f54cc
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: gateway.icloud.com
-- name: https://t.me/ForceRunVPN-🇪🇸-Valencia-589ms-GTHost
-  type: vless
-  server: 93.177.115.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: https://t.me/ForceRunVPN-🏁-694ms-Unknown
-  type: vless
-  server: 45.86.61.133
-  port: 443
-  uuid: e2f3ddd0-10f1-421f-b684-4c943986da65
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: deepl.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-816ms-Datacamp Limited
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-826ms-Datacamp Limited
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-831ms-Datacamp Limited
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: cloudflare.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-848ms-FDCservers.net
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  uuid: b9f0df83-6667-4bb9-a892-398209b5f184
   udp: true
   skip-cert-verify: true
   encryption: none
   sni: www.apple.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-864ms-FDCservers.net
+- name: 🇺🇸 美国 | USA (2)
+  type: vless
+  server: 40.27.216.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: 🇺🇸 美国 | USA (3)
+  type: vless
+  server: 178.156.195.20
+  port: 443
+  uuid: b6f2f614-c456-489d-9560-c58f0e2c07cb
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: static.243.48.222.5.clients.your-server.de
+- name: 🇺🇸 美国 | USA (4)
+  type: vless
+  server: bb.1111-08.ccwu.cc
+  port: 443
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  tls: true
+  sni: bb.1111-08.ccwu.cc
+- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-660ms-Datacamp Limited
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-663ms-Datacamp Limited
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-664ms-Datacamp Limited
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  encryption: none
+  sni: cloudflare.com
+- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-721ms-FDCservers.net
   type: vless
   server: 66.90.116.78
   port: 443
@@ -61755,16 +61605,7 @@ proxies:
   skip-cert-verify: true
   encryption: none
   sni: www.apple.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-869ms-FDCservers.net
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  udp: true
-  skip-cert-verify: true
-  encryption: none
-  sni: www.apple.com
-- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-872ms-FDCservers.net
+- name: https://t.me/ForceRunVPN-🇸🇬-Singapore-722ms-FDCservers.net
   type: vless
   server: 66.90.116.78
   port: 443
@@ -61786,82 +61627,95 @@ proxy-groups:
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (7)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (8)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (9)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (10)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (11)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (12)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (13)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (14)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (15)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (16)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (17)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (18)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (19)
+  - 🇨🇿 Czechia | 🌐 [*CIDR]
+  - 🇨🇿 Czechia | 🌐 [*CIDR] (2)
+  - 🇨🇿 Czechia | 🌐 [*CIDR] (3)
+  - 🇨🇿 Czechia | 🌐 | [*CIDR]
+  - 🇫🇮 Finland [*CIDR]
+  - 🇫🇮 Finland [*CIDR] (2)
+  - 🇫🇮 Finland [*CIDR] (3)
+  - 🇫🇮 Finland | [*CIDR]
+  - 🇫🇮 Finland | [*CIDR] (2)
+  - 🇫🇮 Finland | [*CIDR] (3)
+  - 🇫🇮 Finland | [*CIDR] (4)
+  - 🇫🇮 Finland | [*CIDR] (5)
+  - 🇩🇪 Germany [*CIDR]
+  - 🇩🇪 Germany [*CIDR] (2)
+  - 🇩🇪 Germany [*CIDR] (3)
+  - 🇩🇪 Germany [*CIDR] (4)
+  - 🇩🇪 Germany [*CIDR] (5)
+  - 🇩🇪 Germany [*CIDR] (6)
+  - 🇩🇪 Germany [*CIDR] (7)
+  - 🇩🇪 Germany [*CIDR] (8)
+  - 🇩🇪 Germany [*CIDR] (9)
+  - 🇩🇪 Germany [*CIDR] (10)
+  - 🇩🇪 Germany [*CIDR] (11)
+  - 🇩🇪 Germany [*CIDR] (12)
+  - 🇩🇪 Germany [*CIDR] (13)
+  - 🇩🇪 Germany [*CIDR] (14)
   - 🇩🇪 Germany | [*CIDR]
   - 🇩🇪 Germany | [*CIDR] (2)
   - 🇩🇪 Germany | [*CIDR] (3)
   - 🇩🇪 Germany | [*CIDR] (4)
   - 🇩🇪 Germany | [*CIDR] (5)
+  - 🇩🇪 Germany | [*CIDR] (6)
+  - 🇩🇪 Germany | [*CIDR] (7)
+  - 🇩🇪 Germany | [*CIDR] (8)
+  - 🇩🇪 Germany | [*CIDR] (9)
   - 🇩🇪 Germany | 🌐 [*CIDR]
-  - 🇩🇪 Germany | 🌐 [*CIDR] (2)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (3)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (4)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (5)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (6)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (7)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (8)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (9)
-  - 🇩🇪 Germany | 🌐 | [*CIDR]
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (2)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (3)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (4)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (5)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (6)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (7)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (8)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (9)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (10)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (11)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR]
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (2)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (3)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (4)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (5)
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR]
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR] (2)
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR] (3)
   - 🇳🇴 Norway [*CIDR]
   - 🇳🇴 Norway [*CIDR] (2)
   - 🇳🇴 Norway [*CIDR] (3)
   - 🇳🇴 Norway [*CIDR] (4)
   - 🇳🇴 Norway [*CIDR] (5)
-  - 🇳🇴 Norway | [*CIDR]
+  - 🇳🇴 Norway [*CIDR] (6)
+  - 🇳🇴 Norway [*CIDR] (7)
+  - 🇳🇴 Norway [*CIDR] (8)
+  - 🇳🇴 Norway [*CIDR] (9)
+  - 🇳🇴 Norway [*CIDR] (10)
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR]
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR] (2)
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR] (3)
   - 🇳🇱 The Netherlands [*CIDR]
   - 🇳🇱 The Netherlands | [*CIDR]
   - 🇳🇱 The Netherlands | [*CIDR] (2)
-  - 🇳🇱 The Netherlands | [*CIDR] (3)
-  - 🇳🇱 The Netherlands | [*CIDR] (4)
-  - 🇳🇱 The Netherlands | [*CIDR] (5)
-  - 🇳🇱 The Netherlands | [*CIDR] (6)
-  - 🇳🇱 The Netherlands | [*CIDR] (7)
-  - 🇳🇱 The Netherlands | [*CIDR] (8)
-  - 🇳🇱 The Netherlands | [*CIDR] (9)
-  - 🇳🇱 The Netherlands | [*CIDR] (10)
-  - 🇳🇱 The Netherlands | [*CIDR] (11)
-  - 🇳🇱 The Netherlands | [*CIDR] (12)
-  - 🇳🇱 The Netherlands | [*CIDR] (13)
-  - 🇳🇱 The Netherlands | [*CIDR] (14)
-  - 🇳🇱 The Netherlands | [*CIDR] (15)
-  - 🇳🇱 The Netherlands | [*CIDR] (16)
-  - 🇳🇱 The Netherlands | [*CIDR] (17)
-  - 🇳🇱 The Netherlands | [*CIDR] (18)
-  - 🇳🇱 The Netherlands | [*CIDR] (19)
-  - 🇹🇷 Turkey [*CIDR]
-  - 🇹🇷 Turkey | [*CIDR]
-  - 🇹🇷 Turkey | [*CIDR] (2)
-  - 🇹🇷 Turkey | [*CIDR] (3)
-  - 🇹🇷 Turkey | [*CIDR] (4)
+  - 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  - 🇳🇱 The Netherlands | 🌐 | [*CIDR]
   - 🇺🇸 United States [*CIDR]
+  - 🇺🇸 United States [*CIDR] (2)
+  - 🇺🇸 United States [*CIDR] (3)
+  - 🇺🇸 United States [*CIDR] (4)
+  - 🇺🇸 United States [*CIDR] (5)
   - 🇺🇸 United States | [*CIDR]
   - 🇺🇸 United States | [*CIDR] (2)
   - 🇺🇸 United States | [*CIDR] (3)
   - 🇺🇸 United States | [*CIDR] (4)
+  - 🇺🇸 United States | [*CIDR] (5)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR] (2)
+  - 🇷🇺 Russia [*CIDR]
+  - 🇷🇺 Russia | [*CIDR]
+  - 🇷🇺 Russia | [*CIDR] (2)
+  - 🇷🇺 Russia | 🌐 [*CIDR]
+  - 🇷🇺 Russia | 🌐 | [*CIDR]
+  - 🇷🇺 Russia | 🌐 | [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (3)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (3)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (4)
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (3)
+  - NO GEO [*CIDR]
+  - NO GEO [*CIDR] (2)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] (2)
   - 🇨🇦 Canada, Montreal | [BL]
@@ -62448,31 +62302,48 @@ proxy-groups:
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (21)
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (22)
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (23)
-  - 🎃95@oneclickvpnkeys
-  - '[151308]'
-  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
-  - ⛳41@oneclickvpnkeys
-  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
-  - 🔰 @prrofile_purple (تلگرام)
-  - ✅@vmessprotocol
+  - 🇫🇮 Finland [*CIDR] (4)
+  - 🇫🇮 Finland [*CIDR] (5)
+  - 🇫🇮 Finland [*CIDR] (6)
+  - 🇫🇮 Finland | [*CIDR] (6)
+  - 🇳🇴 Norway | [*CIDR]
+  - 🇳🇴 Norway | [*CIDR] (2)
+  - 🇳🇴 Norway | [*CIDR] (3)
+  - 🇳🇴 Norway | [*CIDR] (4)
+  - 🇳🇴 Norway | [*CIDR] (5)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR] (2)
+  - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
+  - lrnbymaa
   - 'Channel : @Daily_Configs'
+  - ⛳39@oneclickvpnkeys
   - 🇩🇪 @NamiraConfigs
+  - '@FarazV2ray'
+  - 🔺39@oneclickvpnkeys
   - 'Channel : @Daily_Configs '
+  - Tel@V2rayng_Fast 🇮🇹
+  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  - 🧭8@oneclickvpnkeys
+  - '@flyv2ray'
+  - YFZ 814 @Outline_Vpn
   - YFZ 806 @Outline_Vpn
   - 🔺37@oneclickvpnkeys
-  - ✅@vmessprotocol (2)
-  - ⛳39@oneclickvpnkeys
-  - ✅@vmessprotocol (3)
-  - 🔺39@oneclickvpnkeys
-  - 🚦8@oneclickvpnkeys
-  - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
-  - Tel@V2rayng_Fast 🇮🇹
-  - lrnbymaa
-  - 'Channel : @Daily_Configs (2)'
+  - '[151308]'
+  - ✅@vmessprotocol
   - 'سرور رایگان و پرسرعت: v2rayvpno@'
+  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
+  - ⛳41@oneclickvpnkeys
   - YFZ 770 @Outline_Vpn
-  - 🇺🇸 @NamiraConfigs
+  - 'Channel : @Daily_Configs  (2)'
+  - ✅@vmessprotocol (2)
+  - Tel@V2rayng_Fast 🇺🇦
+  - 🚦8@oneclickvpnkeys
+  - 🎃95@oneclickvpnkeys
+  - 'Channel : @Daily_Configs (2)'
+  - ✅@vmessprotocol (3)
   - ⛳36@oneclickvpnkeys
+  - 🇺🇸 @NamiraConfigs
+  - 🔺34@oneclickvpnkeys
+  - 'Channel : @Daily_Configs  (3)'
   - '@VPsave'
   - MTN
   - MCI
@@ -62553,19 +62424,19 @@ proxy-groups:
   - Telegram 👉🏼 @planB_net  • 05
   - '@NexGozar | 6'
   - '@v2ray313 کانالمون 🍓'
-  - '@FarazV2ray'
+  - '@FarazV2ray (2)'
   - '@V2raySaman'
   - '@v2ray_configs_pools🏪 3'
   - '@v2ray313 کانالمون 🍬'
   - ✅  @vistav2ray کانال ما ✅
   - kurdconfig (2)
   - '@Begoo_VPN ³⁰⁸'
-  - '@FarazV2ray (2)'
+  - '@FarazV2ray (3)'
   - '@vmesskhodam'
   - '@vmesskhodam (2)'
   - '@hopev2ray❣️ (2)'
   - '@prrofile_purple | 𝗙𝗮𝗦𝗧 💚 (3)'
-  - 🔰 @prrofile_purple (تلگرام) (2)
+  - 🔰 @prrofile_purple (تلگرام)
   - Arshiavpn12
   - '@NexGozar | 2'
   - '@VPsave (2)'
@@ -62700,7 +62571,7 @@ proxy-groups:
   - '@B2Hub (5)'
   - '@proxy_online_net'
   - '@proxy_online_net (2)'
-  - '@FarazV2ray (3)'
+  - '@FarazV2ray (4)'
   - '@Nexus_Panell چنل تلگرام (2)'
   - '@V2raySaman (2)'
   - '@V2ray_confiig (9)'
@@ -62715,7 +62586,7 @@ proxy-groups:
   - '@proxy_online_net (5)'
   - 🇩🇪@IRAN_V2PING (13)
   - kurdconfig (4)
-  - '@FarazV2ray (4)'
+  - '@FarazV2ray (5)'
   - '@V2raySaman (3)'
   - '@proxy_online_net (6)'
   - 🇩🇪@IRAN_V2PING (14)
@@ -63298,18 +63169,18 @@ proxy-groups:
   - 🚸 Cephalon_ala-[12]
   - 🇮🇷139880 | ⚡️Telegram = t.me/SOSkeyNET
   - '@V2rayNPVTConfig (4)'
+  - 🔰 @prrofile_purple (تلگرام) (2)
   - 🔰 @prrofile_purple (تلگرام) (3)
   - 🔰 @prrofile_purple (تلگرام) (4)
-  - 🔰 @prrofile_purple (تلگرام) (5)
   - '@V2rayNPVTConfig (5)'
-  - 🔰 @prrofile_purple (تلگرام) (6)
+  - 🔰 @prrofile_purple (تلگرام) (5)
   - '@V2rayNPVTConfig (6)'
   - '@filembad (4)'
   - 🇺🇸248356 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (7)
+  - 🔰 @prrofile_purple (تلگرام) (6)
   - 🔵@chillguy_vpn (2)
   - '@V2rayNPVTConfig (7)'
-  - 🔰 @prrofile_purple (تلگرام) (8)
+  - 🔰 @prrofile_purple (تلگرام) (7)
   - TEL;Father_vpn (20)
   - TEL;Father_vpn (21)
   - '@CUSTOMVPNSERVER (9)'
@@ -63352,7 +63223,7 @@ proxy-groups:
   - '@vmesskhodam (7)'
   - '@vmesskhodam (8)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (6)'
-  - '@FarazV2ray (5)'
+  - '@FarazV2ray (6)'
   - '@MDvpnSEC (6)'
   - '@MDvpnSEC 🌱 (6)'
   - '@MDvpnSEC 📍🇪🇺 (2)'
@@ -63465,7 +63336,7 @@ proxy-groups:
   - '[19523] - Telegram : @configraygan'
   - kurdconfig (9)
   - 🇳🇱@FreakConfig
-  - '@FarazV2ray (6)'
+  - '@FarazV2ray (7)'
   - '@V2raySaman (6)'
   - '@V2raySamanbot (9)'
   - '@VPsave (16)'
@@ -63589,7 +63460,7 @@ proxy-groups:
   - '@vasl_bashim (4)'
   - '@vmesskhodam (10)'
   - '@proxy_online_net (18)'
-  - '@FarazV2ray (7)'
+  - '@FarazV2ray (8)'
   - '@V2rayNPVTConfig (8)'
   - '@V2raySaman (7)'
   - '@meliproxyy (15)'
@@ -63633,26 +63504,26 @@ proxy-groups:
   - 'Channel : @Daily_Configs (9)'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ⛱
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🤍
-  - '@FarazV2ray (8)'
+  - '@FarazV2ray (9)'
   - '@V2raySaman (8)'
   - '[19553] - Telegram : @configraygan'
-  - '@FarazV2ray (9)'
+  - '@FarazV2ray (10)'
   - '@V2raySaman (9)'
   - '@V2raySamanbot (11)'
   - '@v2ray313 کانالمون 🌔'
   - '@v2ray313 کانالمون 🍐'
   - '@v2rayng3 (12)'
   - 🔵@chillguy_vpn (5)
-  - '@FarazV2ray (10)'
-  - '@V2raySamanbot (12)'
   - '@FarazV2ray (11)'
+  - '@V2raySamanbot (12)'
+  - '@FarazV2ray (12)'
   - '@V2raySaman (10)'
   - '@vpnsal (2)'
   - Tel@V2ray_confiig (4)
   - '@V2ray_confiig (38)'
   - '@V2rayNPVTConfig (9)'
   - Tel@V2rayng_Fast 🇫🇮
-  - Tel@V2rayng_Fast 🇺🇦
+  - Tel@V2rayng_Fast 🇺🇦 (2)
   - 🔵 @v2rayyng7 12 (09/28)
   - '@vpnsal (3)'
   - Telegram 👉🏼 @planB_net  • 01
@@ -63677,10 +63548,10 @@ proxy-groups:
   - '@vmesskhodam (12)'
   - '@B2Hub (16)'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
-  - '@FarazV2ray (12)'
+  - '@FarazV2ray (13)'
   - '@V2raySaman (11)'
   - configraygan (3)
-  - '@FarazV2ray (13)'
+  - '@FarazV2ray (14)'
   - '@V2raySaman (12)'
   - '@V2raySamanbot (13)'
   - '@v2ray313 کانالمون 🍑'
@@ -63727,10 +63598,10 @@ proxy-groups:
   - '@Napsternetvirani'
   - 🇳🇱 𝐍𝐋² @Fear_Config
   - '@Napsternetvirani (2)'
-  - 🔰 @prrofile_purple (تلگرام) (9)
+  - 🔰 @prrofile_purple (تلگرام) (8)
   - '@NOFILTERING2 (13)'
   - '@B2Hub (18)'
-  - '@FarazV2ray (14)'
+  - '@FarazV2ray (15)'
   - 'Channel : @Daily_Configs (19)'
   - '[19562] - Telegram : @configraygan'
   - '[19531] - Telegram : @configraygan'
@@ -63761,7 +63632,7 @@ proxy-groups:
   - '[19561] - Telegram : @configraygan'
   - canfingV2rayNG-198
   - '@V2raySamanbot (14)'
-  - '@FarazV2ray (15)'
+  - '@FarazV2ray (16)'
   - '@V2raySaman (14)'
   - Tel@V2ray_confiig (5)
   - '@Azaranv2ray'
@@ -63934,7 +63805,7 @@ proxy-groups:
   - '@iTV2RAY+/+MTN'
   - MTMVPN-68
   - AZARBAYJB1@ (2)
-  - 🔰 @prrofile_purple (تلگرام) (10)
+  - 🔰 @prrofile_purple (تلگرام) (9)
   - 🌲94@oneclickvpnkeys
   - '@NexGozar | 7'
   - '@NexGozar | 8 (5)'
@@ -63975,9 +63846,9 @@ proxy-groups:
   - '@leviconfigs🪐-21'
   - '@ConfigV2RayNG (21)'
   - '@Nexus_Panell چنل تلگرام (6)'
+  - 🔰 @prrofile_purple (تلگرام) (10)
   - 🔰 @prrofile_purple (تلگرام) (11)
   - 🔰 @prrofile_purple (تلگرام) (12)
-  - 🔰 @prrofile_purple (تلگرام) (13)
   - MTN+ZULA+@vpnsal @vpnsal @vpnsal
   - '@V2rayNPVTConfig (16)'
   - '🔥Ch: @pPal03🔥'
@@ -64149,17 +64020,17 @@ proxy-groups:
   - '@proxy_online_net (22)'
   - 🇷🇺248245 | ⚡️Telegram = t.me/SOSkeyNET
   - کانال @FaultPass (7)
-  - 🔰 @prrofile_purple (تلگرام) (14)
+  - 🔰 @prrofile_purple (تلگرام) (13)
   - '@cnetvpn🇺🇸(130)'
+  - 🔰 @prrofile_purple (تلگرام) (14)
   - 🔰 @prrofile_purple (تلگرام) (15)
-  - 🔰 @prrofile_purple (تلگرام) (16)
   - '@cnetvpn🇺🇸(127)'
-  - 🔰 @prrofile_purple (تلگرام) (17)
+  - 🔰 @prrofile_purple (تلگرام) (16)
   - '@cnetvpn🇺🇸(131)'
+  - 🔰 @prrofile_purple (تلگرام) (17)
   - 🔰 @prrofile_purple (تلگرام) (18)
-  - 🔰 @prrofile_purple (تلگرام) (19)
   - '@cnetvpn🇺🇸(128)'
-  - 🔰 @prrofile_purple (تلگرام) (20)
+  - 🔰 @prrofile_purple (تلگرام) (19)
   - '@cnetvpn🇺🇸(129)'
   - '@VPsave (26)'
   - '@ConfigV2RayNG (23)'
@@ -64189,7 +64060,7 @@ proxy-groups:
   - filembad-221
   - '@B2Hub (19)'
   - ' AZARBYJAB1@'
-  - '@FarazV2ray (16)'
+  - '@FarazV2ray (17)'
   - '@V2raySaman (15)'
   - '@monix_shop8 🏆'
   - '@v2ray313 کانالمون 🤏'
@@ -64376,7 +64247,7 @@ proxy-groups:
   - '@meliproxyy (23)'
   - '@vpnsal (19)'
   - MTMVPN-259
-  - '@FarazV2ray (17)'
+  - '@FarazV2ray (18)'
   - '@NexGozar | 4 (4)'
   - '@V2rayNPVTConfig (17)'
   - '@V2raySaman (16)'
@@ -64447,7 +64318,7 @@ proxy-groups:
   - MTMVPN-263
   - '@B2Hub (22)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (15)'
-  - '@FarazV2ray (18)'
+  - '@FarazV2ray (19)'
   - '@V2raySaman (17)'
   - '@V2ray_confiig (50)'
   - '@meliproxyy (26)'
@@ -64477,7 +64348,7 @@ proxy-groups:
   - MTMVPN-273
   - '@B2Hub (23)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (16)'
-  - '@FarazV2ray (19)'
+  - '@FarazV2ray (20)'
   - '@V2rayNPVTConfig (18)'
   - '@V2raySaman (18)'
   - '@V2ray_confiig (51)'
@@ -64501,7 +64372,7 @@ proxy-groups:
   - '@VPsave (35)'
   - '@V2ray_Alpha🐫 2'
   - '@ConfigV2RayNG (38)'
-  - '@FarazV2ray (20)'
+  - '@FarazV2ray (21)'
   - '@V2raySaman (19)'
   - Tel-@ProxyMtAlpha👑 5
   - ✅ t.me/bigAVPN ایران آزاد 👑 (3)
@@ -64517,7 +64388,7 @@ proxy-groups:
   - '@B2Hub (24)'
   - '@proxy_online_net (36)'
   - '@ConfigV2RayNG (39)'
-  - '@FarazV2ray (21)'
+  - '@FarazV2ray (22)'
   - '@NexGozar | 7 (3)'
   - '@V2rayNPVTConfig (19)'
   - '@V2raySaman (20)'
@@ -64530,7 +64401,7 @@ proxy-groups:
   - '@fastkanfig (32)'
   - '@meliproxyy (31)'
   - MTMVPN-285
-  - '@FarazV2ray (22)'
+  - '@FarazV2ray (23)'
   - '@V2raySaman (21)'
   - '@fastkanfig (33)'
   - 'Channel : @Daily_Configs (28)'
@@ -64587,7 +64458,7 @@ proxy-groups:
   - '@MigMigVPNSHOP (11)'
   - '@monix_shop8 💎 (4)'
   - Tel-@ProxyMtAlpha🏏 7
-  - 🧭8@oneclickvpnkeys
+  - 🧭8@oneclickvpnkeys (2)
   - '@ICV2RAY (14)'
   - '@MigMigVPNSHOP (12)'
   - '@vpnsal (26)'
@@ -64600,7 +64471,7 @@ proxy-groups:
   - '@v2raybaaz (4)'
   - '@vpnbaz ☂️'
   - 'Channel : @Daily_Configs (29)'
-  - YFZ 814 @Outline_Vpn
+  - YFZ 814 @Outline_Vpn (2)
   - برای اتصال دائمی جوین شو🪀 TelegramID ⌲Express_freevpn 🪩 (5)
   - '@ConfigV2RayNG (43)'
   - '@ICV2RAY (15)'
@@ -64644,7 +64515,7 @@ proxy-groups:
   - ⚡19 | ⚡Telegram = t.me/ex_proxies (4)
   - All Operators @MaSTeRSeRVeR1 (12)
   - '@ConfigV2RayNG (45)'
-  - '@FarazV2ray (23)'
+  - '@FarazV2ray (24)'
   - '@NexGozar | 11 (2)'
   - '@V2rayNPVTConfig (20)'
   - '@V2raySaman (22)'
@@ -64760,7 +64631,7 @@ proxy-groups:
   - '@meliproxyy (37)'
   - MTMVPN-275
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (20)'
-  - '@FarazV2ray (24)'
+  - '@FarazV2ray (25)'
   - '@V2raySaman (23)'
   - '@V2ray_confiig (56)'
   - '@meliproxyy (38)'
@@ -64801,7 +64672,7 @@ proxy-groups:
   - 🔵@chillguy_vpn (19)
   - '@meliproxyy (41)'
   - MTMVPN-280
-  - '@FarazV2ray (25)'
+  - '@FarazV2ray (26)'
   - '@V2raySaman (24)'
   - 'Channel : @Daily_Configs (33)'
   - Telegram 👉🏼 @planB_net  • 07 (6)
@@ -65016,7 +64887,7 @@ proxy-groups:
   - '@V2ray_Alpha🤫 5'
   - Tel@MARAMBASHI 🇷🇺 (8)
   - '@proxy_online_net (67)'
-  - '@FarazV2ray (26)'
+  - '@FarazV2ray (27)'
   - '@V2raySaman (25)'
   - '@v2ray313 کانالمون 🤜'
   - Tel-@ProxyMtAlpha👑8
@@ -65089,7 +64960,7 @@ proxy-groups:
   - MTMVPN-270
   - '@B2Hub (29)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (23)'
-  - '@FarazV2ray (27)'
+  - '@FarazV2ray (28)'
   - '@V2rayNPVTConfig (23)'
   - '@V2raySaman (26)'
   - '@V2ray_confiig (60)'
@@ -65256,7 +65127,7 @@ proxy-groups:
   - '@v2rayng3 (18)'
   - 🚸 Cephalon_ala-[16]
   - '@v2ray313 کانالمون 🥬'
-  - '@FarazV2ray (28)'
+  - '@FarazV2ray (29)'
   - '@NexGozar | 7 (4)'
   - '@V2raySaman (27)'
   - '@v2ray313 کانالمون 🍕'
@@ -65289,9 +65160,9 @@ proxy-groups:
   - 🇳🇱248353 | ⚡️Telegram = t.me/SOSkeyNET
   - '@v2ray313 کانالمون 🚜'
   - YFZ 747 @Outline_Vpn
+  - 🔰 @prrofile_purple (تلگرام) (20)
   - 🔰 @prrofile_purple (تلگرام) (21)
   - 🔰 @prrofile_purple (تلگرام) (22)
-  - 🔰 @prrofile_purple (تلگرام) (23)
   - '@WallWeb Shipzo 🇮🇳-IP (2)'
   - '@WallWeb Shipzo 🇮🇳 (2)'
   - 🔵@chillguy_vpn (25)
@@ -65338,7 +65209,7 @@ proxy-groups:
   - '@mehrosaboran (12)'
   - '@NETMelliAnti (13)'
   - '@v2rayng3 (20)'
-  - 🔰 @prrofile_purple (تلگرام) (24)
+  - 🔰 @prrofile_purple (تلگرام) (23)
   - '@meliproxyy (79)'
   - '@Shh_Proxy-New² (3)'
   - '@V2ray_confiig (67)'
@@ -65391,7 +65262,7 @@ proxy-groups:
   - '@v2ray313 کانالمون 🍒 (2)'
   - Channel:@v2rayng3 (5)
   - Tel-@AZARBAYJB1🌶️ 5
-  - '@FarazV2ray (29)'
+  - '@FarazV2ray (30)'
   - '@V2raySaman (29)'
   - ⭐️@v2rayngsupbot
   - 🇩🇪All⁷ | @BigSmoke_Config (2)
@@ -65421,7 +65292,7 @@ proxy-groups:
   - 🇮🇷IR-🚀@VPNine1 (3)
   - '😛Ch: @pPal03😛جوین بدید😛'
   - '😛Ch: @pPal03😛جوین بدید😛 (2)'
-  - '@FarazV2ray (30)'
+  - '@FarazV2ray (31)'
   - '@V2raySaman (30)'
   - '@VPsave (61)'
   - '@KAFING_2 (12)'
@@ -65499,7 +65370,7 @@ proxy-groups:
   - '@v2ray313 کانالمون 🧭'
   - خرید اشتراک اختصاصی @MDvpnSECBot (7)
   - MTMVPN-121
-  - 🔰 @prrofile_purple (تلگرام) (25)
+  - 🔰 @prrofile_purple (تلگرام) (24)
   - '🐋Tel: @pPal03🐋Join🐋'
   - '🐋Tel: @pPal03🐋Join🐋 (2)'
   - All Operators @MaSTeRSeRVeR1 (18)
@@ -65556,13 +65427,13 @@ proxy-groups:
   - '@proxy_online_net (83)'
   - '@Webshecan-mci2'
   - '@NexGozar | 8 (9)'
-  - '@FarazV2ray (31)'
+  - '@FarazV2ray (32)'
   - 'Telegram : @BinexTiFy 🇩🇪 (9)'
   - '@monix_shop8 🔥 (4)'
   - '@B2Hub (31)'
   - '@TEHRANARGO کانال تلگرام 🕊️ (3)'
   - All Operators @MaSTeRSeRVeR1 (19)
-  - '@FarazV2ray (32)'
+  - '@FarazV2ray (33)'
   - '@v2ray_configs_pools (7)'
   - 🇫🇮139905 | ⚡️Telegram = t.me/SOSkeyNET
   - '[🇹🇷]t.me/v2ray_configs_pools (2)'
@@ -65637,7 +65508,7 @@ proxy-groups:
   - TELEGRAM-leviconfigs?ed=2560&security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=ptr.cyberbear.io&fp=chrome&type=ws&allowInsecure=0&sni=ptr.cyberbear.io#@leviconfigs🪐-19
   - ✅  @vistav2ray کانال ما ✅ (27)
   - 🇳🇱139846 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (26)
+  - 🔰 @prrofile_purple (تلگرام) (25)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (3)
   - '@WebShecan-27Mordad-Night'
   - 🇹🇷@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو
@@ -65648,7 +65519,7 @@ proxy-groups:
   - '@hopev2ray💟'
   - '@Net2ray 🇩🇪'
   - '@v2rayng3 (25)'
-  - 🔰 @prrofile_purple (تلگرام) (27)
+  - 🔰 @prrofile_purple (تلگرام) (26)
   - '@EXPRESSVPN_420'
   - '@Net2ray ⭐️'
   - '@Selinc (8)'
@@ -65665,7 +65536,7 @@ proxy-groups:
   - '@NexGozar | 11 (6)'
   - '@ConfigV2RayNG (76)'
   - '@NexGozar | 2 (5)'
-  - 🔰 @prrofile_purple (تلگرام) (28)
+  - 🔰 @prrofile_purple (تلگرام) (27)
   - '@ConfigV2RayNG (77)'
   - '@NexGozar | 6 (5)'
   - '@prrofile_purple | ViP ⚡ (11)'
@@ -65745,7 +65616,7 @@ proxy-groups:
   - '@ConfigV2RayNG (78)'
   - '@NexGozar | 9 (8)'
   - '@meliproxyy (86)'
-  - '@FarazV2ray (33)'
+  - '@FarazV2ray (34)'
   - '@V2rayNPVTConfig (26)'
   - '@V2raySaman (31)'
   - '@appsooner کانال تلگرام 🕊️ (28)'
@@ -65891,13 +65762,13 @@ proxy-groups:
   - '@leviconfigs🪐-23'
   - '@leviconfigs🪐-4 (6)'
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (4)
-  - 🔰 @prrofile_purple (تلگرام) (29)
+  - 🔰 @prrofile_purple (تلگرام) (28)
   - 🔺@DemonVpn🔻 (5)
   - '@TanhaNet⭐️'
   - '@WallWeb Acqua 🇨🇦-IP (2)'
   - '@WallWeb Acqua 🇨🇦 (2)'
   - Channel:@v2rayng3 (7)
-  - 🔰 @prrofile_purple (تلگرام) (30)
+  - 🔰 @prrofile_purple (تلگرام) (29)
   - '@AZARBAYJB1🧐 4'
   - All Operators @MaSTeRSeRVeR1 (22)
   - '@UnboundWave (2)'
@@ -66055,7 +65926,7 @@ proxy-groups:
   - '@Tarkshodeh 🇷🇴 (8)'
   - 🔺@DemonVpn🔻+Hamrah+Aval (2)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (5)
-  - 🔰 @prrofile_purple (تلگرام) (31)
+  - 🔰 @prrofile_purple (تلگرام) (30)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (6)
   - awlix_ir
   - All Operators @MaSTeRSeRVeR1 (24)
@@ -66102,10 +65973,10 @@ proxy-groups:
   - '[21613] - Telegram : @V2All'
   - '[🇮🇷]t.me/ConfigsHub'
   - 🇮🇷248357 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (32)
+  - 🔰 @prrofile_purple (تلگرام) (31)
   - 🔵@chillguy_vpn (29)
   - '@V2rayNPVTConfig (28)'
-  - 🔰 @prrofile_purple (تلگرام) (33)
+  - 🔰 @prrofile_purple (تلگرام) (32)
   - MTMVPN-3015
   - AdamBarfi-httpupgrade
   - AdamBarfi-ws
@@ -66126,7 +65997,7 @@ proxy-groups:
   - '@V2ray_confiig (90)'
   - '@B2Hub (34)'
   - '@ConfigV2RayNG (83)'
-  - '@FarazV2ray (34)'
+  - '@FarazV2ray (35)'
   - '@MigMigVPNSHOP (21)'
   - '@NexGozar | 1 (7)'
   - '@NexGozar | 2 (7)'
@@ -66141,8 +66012,8 @@ proxy-groups:
   - t.me%2v2ray_configs_pools 🌽
   - 🇹🇷@FreakConfig
   - '@proxy_online_net (95)'
+  - 🔰 @prrofile_purple (تلگرام) (33)
   - 🔰 @prrofile_purple (تلگرام) (34)
-  - 🔰 @prrofile_purple (تلگرام) (35)
   - '@leviconfigs🪐-2 (6)'
   - '@leviconfigs🪐-5 (4)'
   - '@leviconfigs🪐-9 (4)'
@@ -66350,7 +66221,7 @@ proxy-groups:
   - MTMVPN-115
   - MTMVPN-150
   - '@appsooner کانال تلگرام 🕊️ (37)'
-  - '@FarazV2ray (35)'
+  - '@FarazV2ray (36)'
   - '@V2raySamanbot (16)'
   - Telegram 👉🏼 @planB_net  • 01 (13)
   - MTMVPN-108 (2)
@@ -66366,7 +66237,7 @@ proxy-groups:
   - MTMVPN-70
   - MTMVPN-103 (2)
   - MTMVPN-27
-  - '@FarazV2ray (36)'
+  - '@FarazV2ray (37)'
   - '@V2raySaman (33)'
   - '@v2ray313 کانالمون 🍕 (2)'
   - MTMVPN-10
@@ -66378,7 +66249,7 @@ proxy-groups:
   - '[19612] - Telegram : @configraygan'
   - '@appsooner کانال تلگرام 🕊️ (38)'
   - Telegram 👉🏼 @planB_net  • 06 (9)
-  - '@FarazV2ray (37)'
+  - '@FarazV2ray (38)'
   - '@MTMVPN-59'
   - '@V2raySamanbot (17)'
   - '@v2ray313 کانالمون 🍖'
@@ -66606,10 +66477,10 @@ proxy-groups:
   - '[186882]'
   - '@confiig_hub (24)'
   - AZARBAEJAB1@ (2)
+  - 🔰 @prrofile_purple (تلگرام) (35)
   - 🔰 @prrofile_purple (تلگرام) (36)
   - 🔰 @prrofile_purple (تلگرام) (37)
   - 🔰 @prrofile_purple (تلگرام) (38)
-  - 🔰 @prrofile_purple (تلگرام) (39)
   - '@meliproxyy (105)'
   - '@meliproxyy (106)'
   - '@meliproxyy (107)'
@@ -66747,7 +66618,7 @@ proxy-groups:
   - '@bored_vpn (12)'
   - '😇Tel: @pPal03😇'
   - '😇Tel: @pPal03😇 (2)'
-  - 🔰 @prrofile_purple (تلگرام) (40)
+  - 🔰 @prrofile_purple (تلگرام) (39)
   - '@confiig_hub (25)'
   - 🇺🇸139736 | ⚡️Telegram = t.me/SOSkeyNET
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (8)
@@ -66775,7 +66646,7 @@ proxy-groups:
   - '@Tarkshodeh 🇺🇲 (35)'
   - '@hopev2ray💚 (5)'
   - Telegram:@v2rayng3 (36)
-  - 🔰 @prrofile_purple (تلگرام) (41)
+  - 🔰 @prrofile_purple (تلگرام) (40)
   - 🇺🇸139822 | ⚡️Telegram = t.me/SOSkeyNET
   - 🇩🇪 𝐃𝐄² @Fear_Config (3)
   - 🇺🇸139899 | ⚡️Telegram = t.me/SOSkeyNET
@@ -66795,7 +66666,7 @@ proxy-groups:
   - '@hopev2ray🤍 (8)'
   - '@i10VPN⁶ (3)'
   - '@i10VPN⁸ (2)'
-  - 🔰 @prrofile_purple (تلگرام) (42)
+  - 🔰 @prrofile_purple (تلگرام) (41)
   - '@iTV2RAY+/+MTN (5)'
   - '@leviconfigs🪐-12 (6)'
   - '@leviconfigs🪐-16 (4)'
@@ -66839,7 +66710,7 @@ proxy-groups:
   - '@NexGozar | 9 (11)'
   - ⚡️ @Nap_v2ray 🇮🇩
   - '@hopev2ray❤️ (4)'
-  - 🔰 @prrofile_purple (تلگرام) (43)
+  - 🔰 @prrofile_purple (تلگرام) (42)
   - '@KAFING_2 (23)'
   - '@KAFING_2 (24)'
   - '@KAFING_2 (25)'
@@ -66913,7 +66784,7 @@ proxy-groups:
   - '@v2raybaaz (7)'
   - YFZ 768 @Outline_Vpn
   - Tel-@AZARBAYJAB1🍶 5
-  - 🔰 @prrofile_purple (تلگرام) (44)
+  - 🔰 @prrofile_purple (تلگرام) (43)
   - 🇸🇦 Join+Telegram:@Farah_VPN 🇸🇦
   - '@IRAN_V2RAY1 (10)'
   - '@ICV2RAY (24)'
@@ -67037,7 +66908,7 @@ proxy-groups:
   - '@prrofile_purple | 𝗙𝗮𝗦𝗧 💚 (29)'
   - Chanel:@v2rayng3
   - '[173950]'
-  - 🔰 @prrofile_purple (تلگرام) (45)
+  - 🔰 @prrofile_purple (تلگرام) (44)
   - Channel:@v2rayng3 (9)
   - '@Tarkshodeh 🇿🇼 (13)'
   - '@hopev2ray💕 (8)'
@@ -67204,7 +67075,7 @@ proxy-groups:
   - '@meliproxyy (114)'
   - MTMVPN-241
   - '@ConfigV2RayNG (101)'
-  - '@FarazV2ray (38)'
+  - '@FarazV2ray (39)'
   - '@V2rayNPVTConfig (40)'
   - '@V2raySaman (35)'
   - '@meliproxyy (115)'
@@ -67254,7 +67125,7 @@ proxy-groups:
   - 🇫🇷139756 | ⚡️Telegram = t.me/SOSkeyNET
   - TELEGRAM-leviconfigs?ed=2560&security=tls&encryption=none&insecure=0&host=chopin.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=chopin.adaspoloandco.com#@leviconfigs🪐-22
   - '@leviconfigs🪐-7 (6)'
-  - 🔰 @prrofile_purple (تلگرام) (46)
+  - 🔰 @prrofile_purple (تلگرام) (45)
   - Telegram:@v2rayng3 (43)
   - 'TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=momi.clinickazadi.ir&fp=chrome&type=ws&allowInsecure=0&sni=momi.clinickazadi.ir#[19527]
     - Telegram : @configraygan'
@@ -67539,9 +67410,15 @@ proxy-groups:
   - 'سرورها به ترتیب خلوت بودن از بالا به پایین مرتب شده اند:'
   - '@Everyday_VPN | 01 🇩🇪⚡️'
   - 美国+CloudFlare节点
-  - 美国+Muskingum+College
   - 美国+CloudFlare节点 (2)
-  - 美国+V2CROSS.COM
+  - 美国+CloudFlare节点 (3)
+  - 美国+CloudFlare节点 (4)
+  - 美国+CloudFlare节点 (5)
+  - 英国+V2CROSS.COM
+  - 美国+CloudFlare节点 (6)
+  - 美国+CloudFlare节点 (7)
+  - 美国+CloudFlare节点 (8)
+  - 美国+Muskingum+College
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
@@ -67621,97 +67498,36 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2'
   - '🇳🇱 荷兰 | NLD #3'
   - TW_speednode_0026
-  - 🇨🇦[www.v2nodes.com] vless-CA-1... (2)
-  - 🇸🇬[www.v2nodes.com] vless-SG
-  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1 (2)'
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇳🇱NL_1|2.0MB/s
-  - 🇬🇧[www.v2nodes.com] vless-GB-1...
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2 (2)'
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #3'
-  - 🏳[www.v2nodes.com] vless- (2)
-  - '🇨🇳 CN_231 #1'
-  - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1... (2)
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇸🇪[www.v2nodes.com] vless-SE-1... (2)
-  - '🇸🇪 瑞典 | SWE #3'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - '🏳[www.v2nodes.com] vless- #2'
-  - '🇩🇪 德国 | DEU #3'
-  - 🇺🇸US_3|1.1MB/s
-  - 🇺🇸US_14|1.8MB/s
-  - 🇨🇭CH_2|2.9MB/s
-  - 🇨🇭CH_3|1.3MB/s
-  - 🇩🇪DE_13|1.5MB/s
-  - 🇩🇪DE_14|1.2MB/s
-  - 🇪🇸ES_3|1.7MB/s
-  - 🇪🇸ES_7|1.5MB/s
-  - 🇳🇱NL_2|1.0MB/s (2)
-  - 🇳🇱NL_3|1.7MB/s
-  - 🇮🇹IT_8|2.0MB/s
-  - 🇪🇸ES_5|2.6MB/s
-  - 🇸🇪SE_5|1.7MB/s
-  - 🇺🇸US_16|1.2MB/s
-  - 🇨🇭CH_7|1.4MB/s
-  - 🇳🇱NL_4|2.0MB/s
-  - 🇺🇸US_18|2.0MB/s
-  - 🇨🇭CH_8|1.1MB/s
-  - 🇩🇪DE_29|1.7MB/s
-  - 🇳🇱NL_5|2.3MB/s
-  - 🇺🇸US_20|1.0MB/s
-  - 🇳🇱NL_6|1.2MB/s
-  - 🇮🇹IT_9|1.7MB/s
-  - 🇺🇸US_21|1.4MB/s
-  - 🇩🇪DE_31|2.0MB/s
-  - '🇦🇱 AL_189 #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - '🇨🇦 加拿大 | CAN #2'
-  - '🇨🇦 加拿大 | CAN #4'
-  - '🇨🇦 加拿大 | CAN #6'
-  - '🇩🇪 德国 | DEU #10'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇮🇹 意大利 | ITA #2'
-  - '🇲🇽 墨西哥 | MEX #1'
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #9'
-  - '🇺🇸 美国 | USA #13'
-  - '🇺🇸 美国 | USA #14'
-  - '🇺🇸 美国 | USA #19'
-  - 🇧🇪 比利时 | BEL
+  - 🇦🇱 AL_37
   - 🇨🇦 加拿大 | CAN
   - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU (2)
   - 🇩🇪 德国 | DEU (3)
-  - 🇩🇪 德国 | DEU (4)
-  - 🇪🇪 爱沙尼亚 | EST
   - 🇬🇧 英国 | GBR
-  - 🇬🇧 英国 | GBR (2)
   - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG (2)
+  - 🇭🇰 香港 | HKG (3)
+  - 🇭🇰 香港 | HKG (4)
   - 🇮🇹 意大利 | ITA
-  - 🇮🇹 意大利 | ITA (2)
+  - 🇯🇵 日本 | JPN
+  - 🇰🇷 韩国 | KOR
+  - 🇱🇹 立陶宛 | LTU
   - 🇲🇾 马来西亚 | MYS
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD (2)
   - 🇳🇱 荷兰 | NLD (3)
-  - 🇳🇱 荷兰 | NLD (4)
   - 🇸🇪 瑞典 | SWE
+  - 🇸🇬 新加坡 | SGP
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA (2)
   - 🇺🇸 美国 | USA (3)
-  - https://t.me/ForceRunVPN-🇦🇹-Vienna-562ms-Aeza Group LLC
-  - https://t.me/ForceRunVPN-🇪🇸-Valencia-589ms-GTHost
-  - https://t.me/ForceRunVPN-🏁-694ms-Unknown
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-816ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-826ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-831ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-848ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-864ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-869ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-872ms-FDCservers.net
+  - 🇺🇸 美国 | USA (4)
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-660ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-663ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-664ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-721ms-FDCservers.net
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-722ms-FDCservers.net
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 Прокси
@@ -67727,82 +67543,95 @@ proxy-groups:
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (7)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (8)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (9)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (10)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (11)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (12)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (13)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (14)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (15)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (16)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (17)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (18)
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] (19)
+  - 🇨🇿 Czechia | 🌐 [*CIDR]
+  - 🇨🇿 Czechia | 🌐 [*CIDR] (2)
+  - 🇨🇿 Czechia | 🌐 [*CIDR] (3)
+  - 🇨🇿 Czechia | 🌐 | [*CIDR]
+  - 🇫🇮 Finland [*CIDR]
+  - 🇫🇮 Finland [*CIDR] (2)
+  - 🇫🇮 Finland [*CIDR] (3)
+  - 🇫🇮 Finland | [*CIDR]
+  - 🇫🇮 Finland | [*CIDR] (2)
+  - 🇫🇮 Finland | [*CIDR] (3)
+  - 🇫🇮 Finland | [*CIDR] (4)
+  - 🇫🇮 Finland | [*CIDR] (5)
+  - 🇩🇪 Germany [*CIDR]
+  - 🇩🇪 Germany [*CIDR] (2)
+  - 🇩🇪 Germany [*CIDR] (3)
+  - 🇩🇪 Germany [*CIDR] (4)
+  - 🇩🇪 Germany [*CIDR] (5)
+  - 🇩🇪 Germany [*CIDR] (6)
+  - 🇩🇪 Germany [*CIDR] (7)
+  - 🇩🇪 Germany [*CIDR] (8)
+  - 🇩🇪 Germany [*CIDR] (9)
+  - 🇩🇪 Germany [*CIDR] (10)
+  - 🇩🇪 Germany [*CIDR] (11)
+  - 🇩🇪 Germany [*CIDR] (12)
+  - 🇩🇪 Germany [*CIDR] (13)
+  - 🇩🇪 Germany [*CIDR] (14)
   - 🇩🇪 Germany | [*CIDR]
   - 🇩🇪 Germany | [*CIDR] (2)
   - 🇩🇪 Germany | [*CIDR] (3)
   - 🇩🇪 Germany | [*CIDR] (4)
   - 🇩🇪 Germany | [*CIDR] (5)
+  - 🇩🇪 Germany | [*CIDR] (6)
+  - 🇩🇪 Germany | [*CIDR] (7)
+  - 🇩🇪 Germany | [*CIDR] (8)
+  - 🇩🇪 Germany | [*CIDR] (9)
   - 🇩🇪 Germany | 🌐 [*CIDR]
-  - 🇩🇪 Germany | 🌐 [*CIDR] (2)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (3)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (4)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (5)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (6)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (7)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (8)
-  - 🇩🇪 Germany | 🌐 [*CIDR] (9)
-  - 🇩🇪 Germany | 🌐 | [*CIDR]
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (2)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (3)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (4)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (5)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (6)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (7)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (8)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (9)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (10)
-  - 🇩🇪 Germany | 🌐 | [*CIDR] (11)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR]
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (2)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (3)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (4)
-  - 🇰🇿 Kazakhstan | 🌐 | [*CIDR] (5)
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR]
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR] (2)
+  - 🇳🇬 Nigeria | 🌐 | [*CIDR] (3)
   - 🇳🇴 Norway [*CIDR]
   - 🇳🇴 Norway [*CIDR] (2)
   - 🇳🇴 Norway [*CIDR] (3)
   - 🇳🇴 Norway [*CIDR] (4)
   - 🇳🇴 Norway [*CIDR] (5)
-  - 🇳🇴 Norway | [*CIDR]
+  - 🇳🇴 Norway [*CIDR] (6)
+  - 🇳🇴 Norway [*CIDR] (7)
+  - 🇳🇴 Norway [*CIDR] (8)
+  - 🇳🇴 Norway [*CIDR] (9)
+  - 🇳🇴 Norway [*CIDR] (10)
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR]
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR] (2)
+  - 🇨🇭 Switzerland | 🌐 | [*CIDR] (3)
   - 🇳🇱 The Netherlands [*CIDR]
   - 🇳🇱 The Netherlands | [*CIDR]
   - 🇳🇱 The Netherlands | [*CIDR] (2)
-  - 🇳🇱 The Netherlands | [*CIDR] (3)
-  - 🇳🇱 The Netherlands | [*CIDR] (4)
-  - 🇳🇱 The Netherlands | [*CIDR] (5)
-  - 🇳🇱 The Netherlands | [*CIDR] (6)
-  - 🇳🇱 The Netherlands | [*CIDR] (7)
-  - 🇳🇱 The Netherlands | [*CIDR] (8)
-  - 🇳🇱 The Netherlands | [*CIDR] (9)
-  - 🇳🇱 The Netherlands | [*CIDR] (10)
-  - 🇳🇱 The Netherlands | [*CIDR] (11)
-  - 🇳🇱 The Netherlands | [*CIDR] (12)
-  - 🇳🇱 The Netherlands | [*CIDR] (13)
-  - 🇳🇱 The Netherlands | [*CIDR] (14)
-  - 🇳🇱 The Netherlands | [*CIDR] (15)
-  - 🇳🇱 The Netherlands | [*CIDR] (16)
-  - 🇳🇱 The Netherlands | [*CIDR] (17)
-  - 🇳🇱 The Netherlands | [*CIDR] (18)
-  - 🇳🇱 The Netherlands | [*CIDR] (19)
-  - 🇹🇷 Turkey [*CIDR]
-  - 🇹🇷 Turkey | [*CIDR]
-  - 🇹🇷 Turkey | [*CIDR] (2)
-  - 🇹🇷 Turkey | [*CIDR] (3)
-  - 🇹🇷 Turkey | [*CIDR] (4)
+  - 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  - 🇳🇱 The Netherlands | 🌐 | [*CIDR]
   - 🇺🇸 United States [*CIDR]
+  - 🇺🇸 United States [*CIDR] (2)
+  - 🇺🇸 United States [*CIDR] (3)
+  - 🇺🇸 United States [*CIDR] (4)
+  - 🇺🇸 United States [*CIDR] (5)
   - 🇺🇸 United States | [*CIDR]
   - 🇺🇸 United States | [*CIDR] (2)
   - 🇺🇸 United States | [*CIDR] (3)
   - 🇺🇸 United States | [*CIDR] (4)
+  - 🇺🇸 United States | [*CIDR] (5)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 | [*CIDR] (2)
+  - 🇷🇺 Russia [*CIDR]
+  - 🇷🇺 Russia | [*CIDR]
+  - 🇷🇺 Russia | [*CIDR] (2)
+  - 🇷🇺 Russia | 🌐 [*CIDR]
+  - 🇷🇺 Russia | 🌐 | [*CIDR]
+  - 🇷🇺 Russia | 🌐 | [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR] (3)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (3)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR] (4)
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR]
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (2)
+  - 🌐 Anycast-IP | 🇵🇱 🇺🇸 [*CIDR] (3)
+  - NO GEO [*CIDR]
+  - NO GEO [*CIDR] (2)
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] (2)
   - 🇨🇦 Canada, Montreal | [BL]
@@ -68389,31 +68218,48 @@ proxy-groups:
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (21)
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (22)
   - 🌐 Anycast-IP | 🇺🇸 | [BL] (23)
-  - 🎃95@oneclickvpnkeys
-  - '[151308]'
-  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
-  - ⛳41@oneclickvpnkeys
-  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
-  - 🔰 @prrofile_purple (تلگرام)
-  - ✅@vmessprotocol
+  - 🇫🇮 Finland [*CIDR] (4)
+  - 🇫🇮 Finland [*CIDR] (5)
+  - 🇫🇮 Finland [*CIDR] (6)
+  - 🇫🇮 Finland | [*CIDR] (6)
+  - 🇳🇴 Norway | [*CIDR]
+  - 🇳🇴 Norway | [*CIDR] (2)
+  - 🇳🇴 Norway | [*CIDR] (3)
+  - 🇳🇴 Norway | [*CIDR] (4)
+  - 🇳🇴 Norway | [*CIDR] (5)
+  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [*CIDR] (2)
+  - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
+  - lrnbymaa
   - 'Channel : @Daily_Configs'
+  - ⛳39@oneclickvpnkeys
   - 🇩🇪 @NamiraConfigs
+  - '@FarazV2ray'
+  - 🔺39@oneclickvpnkeys
   - 'Channel : @Daily_Configs '
+  - Tel@V2rayng_Fast 🇮🇹
+  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  - 🧭8@oneclickvpnkeys
+  - '@flyv2ray'
+  - YFZ 814 @Outline_Vpn
   - YFZ 806 @Outline_Vpn
   - 🔺37@oneclickvpnkeys
-  - ✅@vmessprotocol (2)
-  - ⛳39@oneclickvpnkeys
-  - ✅@vmessprotocol (3)
-  - 🔺39@oneclickvpnkeys
-  - 🚦8@oneclickvpnkeys
-  - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
-  - Tel@V2rayng_Fast 🇮🇹
-  - lrnbymaa
-  - 'Channel : @Daily_Configs (2)'
+  - '[151308]'
+  - ✅@vmessprotocol
   - 'سرور رایگان و پرسرعت: v2rayvpno@'
+  - کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ (2)
+  - ⛳41@oneclickvpnkeys
   - YFZ 770 @Outline_Vpn
-  - 🇺🇸 @NamiraConfigs
+  - 'Channel : @Daily_Configs  (2)'
+  - ✅@vmessprotocol (2)
+  - Tel@V2rayng_Fast 🇺🇦
+  - 🚦8@oneclickvpnkeys
+  - 🎃95@oneclickvpnkeys
+  - 'Channel : @Daily_Configs (2)'
+  - ✅@vmessprotocol (3)
   - ⛳36@oneclickvpnkeys
+  - 🇺🇸 @NamiraConfigs
+  - 🔺34@oneclickvpnkeys
+  - 'Channel : @Daily_Configs  (3)'
   - '@VPsave'
   - MTN
   - MCI
@@ -68494,19 +68340,19 @@ proxy-groups:
   - Telegram 👉🏼 @planB_net  • 05
   - '@NexGozar | 6'
   - '@v2ray313 کانالمون 🍓'
-  - '@FarazV2ray'
+  - '@FarazV2ray (2)'
   - '@V2raySaman'
   - '@v2ray_configs_pools🏪 3'
   - '@v2ray313 کانالمون 🍬'
   - ✅  @vistav2ray کانال ما ✅
   - kurdconfig (2)
   - '@Begoo_VPN ³⁰⁸'
-  - '@FarazV2ray (2)'
+  - '@FarazV2ray (3)'
   - '@vmesskhodam'
   - '@vmesskhodam (2)'
   - '@hopev2ray❣️ (2)'
   - '@prrofile_purple | 𝗙𝗮𝗦𝗧 💚 (3)'
-  - 🔰 @prrofile_purple (تلگرام) (2)
+  - 🔰 @prrofile_purple (تلگرام)
   - Arshiavpn12
   - '@NexGozar | 2'
   - '@VPsave (2)'
@@ -68641,7 +68487,7 @@ proxy-groups:
   - '@B2Hub (5)'
   - '@proxy_online_net'
   - '@proxy_online_net (2)'
-  - '@FarazV2ray (3)'
+  - '@FarazV2ray (4)'
   - '@Nexus_Panell چنل تلگرام (2)'
   - '@V2raySaman (2)'
   - '@V2ray_confiig (9)'
@@ -68656,7 +68502,7 @@ proxy-groups:
   - '@proxy_online_net (5)'
   - 🇩🇪@IRAN_V2PING (13)
   - kurdconfig (4)
-  - '@FarazV2ray (4)'
+  - '@FarazV2ray (5)'
   - '@V2raySaman (3)'
   - '@proxy_online_net (6)'
   - 🇩🇪@IRAN_V2PING (14)
@@ -69239,18 +69085,18 @@ proxy-groups:
   - 🚸 Cephalon_ala-[12]
   - 🇮🇷139880 | ⚡️Telegram = t.me/SOSkeyNET
   - '@V2rayNPVTConfig (4)'
+  - 🔰 @prrofile_purple (تلگرام) (2)
   - 🔰 @prrofile_purple (تلگرام) (3)
   - 🔰 @prrofile_purple (تلگرام) (4)
-  - 🔰 @prrofile_purple (تلگرام) (5)
   - '@V2rayNPVTConfig (5)'
-  - 🔰 @prrofile_purple (تلگرام) (6)
+  - 🔰 @prrofile_purple (تلگرام) (5)
   - '@V2rayNPVTConfig (6)'
   - '@filembad (4)'
   - 🇺🇸248356 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (7)
+  - 🔰 @prrofile_purple (تلگرام) (6)
   - 🔵@chillguy_vpn (2)
   - '@V2rayNPVTConfig (7)'
-  - 🔰 @prrofile_purple (تلگرام) (8)
+  - 🔰 @prrofile_purple (تلگرام) (7)
   - TEL;Father_vpn (20)
   - TEL;Father_vpn (21)
   - '@CUSTOMVPNSERVER (9)'
@@ -69293,7 +69139,7 @@ proxy-groups:
   - '@vmesskhodam (7)'
   - '@vmesskhodam (8)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (6)'
-  - '@FarazV2ray (5)'
+  - '@FarazV2ray (6)'
   - '@MDvpnSEC (6)'
   - '@MDvpnSEC 🌱 (6)'
   - '@MDvpnSEC 📍🇪🇺 (2)'
@@ -69406,7 +69252,7 @@ proxy-groups:
   - '[19523] - Telegram : @configraygan'
   - kurdconfig (9)
   - 🇳🇱@FreakConfig
-  - '@FarazV2ray (6)'
+  - '@FarazV2ray (7)'
   - '@V2raySaman (6)'
   - '@V2raySamanbot (9)'
   - '@VPsave (16)'
@@ -69530,7 +69376,7 @@ proxy-groups:
   - '@vasl_bashim (4)'
   - '@vmesskhodam (10)'
   - '@proxy_online_net (18)'
-  - '@FarazV2ray (7)'
+  - '@FarazV2ray (8)'
   - '@V2rayNPVTConfig (8)'
   - '@V2raySaman (7)'
   - '@meliproxyy (15)'
@@ -69574,26 +69420,26 @@ proxy-groups:
   - 'Channel : @Daily_Configs (9)'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ⛱
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🤍
-  - '@FarazV2ray (8)'
+  - '@FarazV2ray (9)'
   - '@V2raySaman (8)'
   - '[19553] - Telegram : @configraygan'
-  - '@FarazV2ray (9)'
+  - '@FarazV2ray (10)'
   - '@V2raySaman (9)'
   - '@V2raySamanbot (11)'
   - '@v2ray313 کانالمون 🌔'
   - '@v2ray313 کانالمون 🍐'
   - '@v2rayng3 (12)'
   - 🔵@chillguy_vpn (5)
-  - '@FarazV2ray (10)'
-  - '@V2raySamanbot (12)'
   - '@FarazV2ray (11)'
+  - '@V2raySamanbot (12)'
+  - '@FarazV2ray (12)'
   - '@V2raySaman (10)'
   - '@vpnsal (2)'
   - Tel@V2ray_confiig (4)
   - '@V2ray_confiig (38)'
   - '@V2rayNPVTConfig (9)'
   - Tel@V2rayng_Fast 🇫🇮
-  - Tel@V2rayng_Fast 🇺🇦
+  - Tel@V2rayng_Fast 🇺🇦 (2)
   - 🔵 @v2rayyng7 12 (09/28)
   - '@vpnsal (3)'
   - Telegram 👉🏼 @planB_net  • 01
@@ -69618,10 +69464,10 @@ proxy-groups:
   - '@vmesskhodam (12)'
   - '@B2Hub (16)'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
-  - '@FarazV2ray (12)'
+  - '@FarazV2ray (13)'
   - '@V2raySaman (11)'
   - configraygan (3)
-  - '@FarazV2ray (13)'
+  - '@FarazV2ray (14)'
   - '@V2raySaman (12)'
   - '@V2raySamanbot (13)'
   - '@v2ray313 کانالمون 🍑'
@@ -69668,10 +69514,10 @@ proxy-groups:
   - '@Napsternetvirani'
   - 🇳🇱 𝐍𝐋² @Fear_Config
   - '@Napsternetvirani (2)'
-  - 🔰 @prrofile_purple (تلگرام) (9)
+  - 🔰 @prrofile_purple (تلگرام) (8)
   - '@NOFILTERING2 (13)'
   - '@B2Hub (18)'
-  - '@FarazV2ray (14)'
+  - '@FarazV2ray (15)'
   - 'Channel : @Daily_Configs (19)'
   - '[19562] - Telegram : @configraygan'
   - '[19531] - Telegram : @configraygan'
@@ -69702,7 +69548,7 @@ proxy-groups:
   - '[19561] - Telegram : @configraygan'
   - canfingV2rayNG-198
   - '@V2raySamanbot (14)'
-  - '@FarazV2ray (15)'
+  - '@FarazV2ray (16)'
   - '@V2raySaman (14)'
   - Tel@V2ray_confiig (5)
   - '@Azaranv2ray'
@@ -69875,7 +69721,7 @@ proxy-groups:
   - '@iTV2RAY+/+MTN'
   - MTMVPN-68
   - AZARBAYJB1@ (2)
-  - 🔰 @prrofile_purple (تلگرام) (10)
+  - 🔰 @prrofile_purple (تلگرام) (9)
   - 🌲94@oneclickvpnkeys
   - '@NexGozar | 7'
   - '@NexGozar | 8 (5)'
@@ -69916,9 +69762,9 @@ proxy-groups:
   - '@leviconfigs🪐-21'
   - '@ConfigV2RayNG (21)'
   - '@Nexus_Panell چنل تلگرام (6)'
+  - 🔰 @prrofile_purple (تلگرام) (10)
   - 🔰 @prrofile_purple (تلگرام) (11)
   - 🔰 @prrofile_purple (تلگرام) (12)
-  - 🔰 @prrofile_purple (تلگرام) (13)
   - MTN+ZULA+@vpnsal @vpnsal @vpnsal
   - '@V2rayNPVTConfig (16)'
   - '🔥Ch: @pPal03🔥'
@@ -70090,17 +69936,17 @@ proxy-groups:
   - '@proxy_online_net (22)'
   - 🇷🇺248245 | ⚡️Telegram = t.me/SOSkeyNET
   - کانال @FaultPass (7)
-  - 🔰 @prrofile_purple (تلگرام) (14)
+  - 🔰 @prrofile_purple (تلگرام) (13)
   - '@cnetvpn🇺🇸(130)'
+  - 🔰 @prrofile_purple (تلگرام) (14)
   - 🔰 @prrofile_purple (تلگرام) (15)
-  - 🔰 @prrofile_purple (تلگرام) (16)
   - '@cnetvpn🇺🇸(127)'
-  - 🔰 @prrofile_purple (تلگرام) (17)
+  - 🔰 @prrofile_purple (تلگرام) (16)
   - '@cnetvpn🇺🇸(131)'
+  - 🔰 @prrofile_purple (تلگرام) (17)
   - 🔰 @prrofile_purple (تلگرام) (18)
-  - 🔰 @prrofile_purple (تلگرام) (19)
   - '@cnetvpn🇺🇸(128)'
-  - 🔰 @prrofile_purple (تلگرام) (20)
+  - 🔰 @prrofile_purple (تلگرام) (19)
   - '@cnetvpn🇺🇸(129)'
   - '@VPsave (26)'
   - '@ConfigV2RayNG (23)'
@@ -70130,7 +69976,7 @@ proxy-groups:
   - filembad-221
   - '@B2Hub (19)'
   - ' AZARBYJAB1@'
-  - '@FarazV2ray (16)'
+  - '@FarazV2ray (17)'
   - '@V2raySaman (15)'
   - '@monix_shop8 🏆'
   - '@v2ray313 کانالمون 🤏'
@@ -70317,7 +70163,7 @@ proxy-groups:
   - '@meliproxyy (23)'
   - '@vpnsal (19)'
   - MTMVPN-259
-  - '@FarazV2ray (17)'
+  - '@FarazV2ray (18)'
   - '@NexGozar | 4 (4)'
   - '@V2rayNPVTConfig (17)'
   - '@V2raySaman (16)'
@@ -70388,7 +70234,7 @@ proxy-groups:
   - MTMVPN-263
   - '@B2Hub (22)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (15)'
-  - '@FarazV2ray (18)'
+  - '@FarazV2ray (19)'
   - '@V2raySaman (17)'
   - '@V2ray_confiig (50)'
   - '@meliproxyy (26)'
@@ -70418,7 +70264,7 @@ proxy-groups:
   - MTMVPN-273
   - '@B2Hub (23)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (16)'
-  - '@FarazV2ray (19)'
+  - '@FarazV2ray (20)'
   - '@V2rayNPVTConfig (18)'
   - '@V2raySaman (18)'
   - '@V2ray_confiig (51)'
@@ -70442,7 +70288,7 @@ proxy-groups:
   - '@VPsave (35)'
   - '@V2ray_Alpha🐫 2'
   - '@ConfigV2RayNG (38)'
-  - '@FarazV2ray (20)'
+  - '@FarazV2ray (21)'
   - '@V2raySaman (19)'
   - Tel-@ProxyMtAlpha👑 5
   - ✅ t.me/bigAVPN ایران آزاد 👑 (3)
@@ -70458,7 +70304,7 @@ proxy-groups:
   - '@B2Hub (24)'
   - '@proxy_online_net (36)'
   - '@ConfigV2RayNG (39)'
-  - '@FarazV2ray (21)'
+  - '@FarazV2ray (22)'
   - '@NexGozar | 7 (3)'
   - '@V2rayNPVTConfig (19)'
   - '@V2raySaman (20)'
@@ -70471,7 +70317,7 @@ proxy-groups:
   - '@fastkanfig (32)'
   - '@meliproxyy (31)'
   - MTMVPN-285
-  - '@FarazV2ray (22)'
+  - '@FarazV2ray (23)'
   - '@V2raySaman (21)'
   - '@fastkanfig (33)'
   - 'Channel : @Daily_Configs (28)'
@@ -70528,7 +70374,7 @@ proxy-groups:
   - '@MigMigVPNSHOP (11)'
   - '@monix_shop8 💎 (4)'
   - Tel-@ProxyMtAlpha🏏 7
-  - 🧭8@oneclickvpnkeys
+  - 🧭8@oneclickvpnkeys (2)
   - '@ICV2RAY (14)'
   - '@MigMigVPNSHOP (12)'
   - '@vpnsal (26)'
@@ -70541,7 +70387,7 @@ proxy-groups:
   - '@v2raybaaz (4)'
   - '@vpnbaz ☂️'
   - 'Channel : @Daily_Configs (29)'
-  - YFZ 814 @Outline_Vpn
+  - YFZ 814 @Outline_Vpn (2)
   - برای اتصال دائمی جوین شو🪀 TelegramID ⌲Express_freevpn 🪩 (5)
   - '@ConfigV2RayNG (43)'
   - '@ICV2RAY (15)'
@@ -70585,7 +70431,7 @@ proxy-groups:
   - ⚡19 | ⚡Telegram = t.me/ex_proxies (4)
   - All Operators @MaSTeRSeRVeR1 (12)
   - '@ConfigV2RayNG (45)'
-  - '@FarazV2ray (23)'
+  - '@FarazV2ray (24)'
   - '@NexGozar | 11 (2)'
   - '@V2rayNPVTConfig (20)'
   - '@V2raySaman (22)'
@@ -70701,7 +70547,7 @@ proxy-groups:
   - '@meliproxyy (37)'
   - MTMVPN-275
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (20)'
-  - '@FarazV2ray (24)'
+  - '@FarazV2ray (25)'
   - '@V2raySaman (23)'
   - '@V2ray_confiig (56)'
   - '@meliproxyy (38)'
@@ -70742,7 +70588,7 @@ proxy-groups:
   - 🔵@chillguy_vpn (19)
   - '@meliproxyy (41)'
   - MTMVPN-280
-  - '@FarazV2ray (25)'
+  - '@FarazV2ray (26)'
   - '@V2raySaman (24)'
   - 'Channel : @Daily_Configs (33)'
   - Telegram 👉🏼 @planB_net  • 07 (6)
@@ -70957,7 +70803,7 @@ proxy-groups:
   - '@V2ray_Alpha🤫 5'
   - Tel@MARAMBASHI 🇷🇺 (8)
   - '@proxy_online_net (67)'
-  - '@FarazV2ray (26)'
+  - '@FarazV2ray (27)'
   - '@V2raySaman (25)'
   - '@v2ray313 کانالمون 🤜'
   - Tel-@ProxyMtAlpha👑8
@@ -71030,7 +70876,7 @@ proxy-groups:
   - MTMVPN-270
   - '@B2Hub (29)'
   - ' ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn] (23)'
-  - '@FarazV2ray (27)'
+  - '@FarazV2ray (28)'
   - '@V2rayNPVTConfig (23)'
   - '@V2raySaman (26)'
   - '@V2ray_confiig (60)'
@@ -71197,7 +71043,7 @@ proxy-groups:
   - '@v2rayng3 (18)'
   - 🚸 Cephalon_ala-[16]
   - '@v2ray313 کانالمون 🥬'
-  - '@FarazV2ray (28)'
+  - '@FarazV2ray (29)'
   - '@NexGozar | 7 (4)'
   - '@V2raySaman (27)'
   - '@v2ray313 کانالمون 🍕'
@@ -71230,9 +71076,9 @@ proxy-groups:
   - 🇳🇱248353 | ⚡️Telegram = t.me/SOSkeyNET
   - '@v2ray313 کانالمون 🚜'
   - YFZ 747 @Outline_Vpn
+  - 🔰 @prrofile_purple (تلگرام) (20)
   - 🔰 @prrofile_purple (تلگرام) (21)
   - 🔰 @prrofile_purple (تلگرام) (22)
-  - 🔰 @prrofile_purple (تلگرام) (23)
   - '@WallWeb Shipzo 🇮🇳-IP (2)'
   - '@WallWeb Shipzo 🇮🇳 (2)'
   - 🔵@chillguy_vpn (25)
@@ -71279,7 +71125,7 @@ proxy-groups:
   - '@mehrosaboran (12)'
   - '@NETMelliAnti (13)'
   - '@v2rayng3 (20)'
-  - 🔰 @prrofile_purple (تلگرام) (24)
+  - 🔰 @prrofile_purple (تلگرام) (23)
   - '@meliproxyy (79)'
   - '@Shh_Proxy-New² (3)'
   - '@V2ray_confiig (67)'
@@ -71332,7 +71178,7 @@ proxy-groups:
   - '@v2ray313 کانالمون 🍒 (2)'
   - Channel:@v2rayng3 (5)
   - Tel-@AZARBAYJB1🌶️ 5
-  - '@FarazV2ray (29)'
+  - '@FarazV2ray (30)'
   - '@V2raySaman (29)'
   - ⭐️@v2rayngsupbot
   - 🇩🇪All⁷ | @BigSmoke_Config (2)
@@ -71362,7 +71208,7 @@ proxy-groups:
   - 🇮🇷IR-🚀@VPNine1 (3)
   - '😛Ch: @pPal03😛جوین بدید😛'
   - '😛Ch: @pPal03😛جوین بدید😛 (2)'
-  - '@FarazV2ray (30)'
+  - '@FarazV2ray (31)'
   - '@V2raySaman (30)'
   - '@VPsave (61)'
   - '@KAFING_2 (12)'
@@ -71440,7 +71286,7 @@ proxy-groups:
   - '@v2ray313 کانالمون 🧭'
   - خرید اشتراک اختصاصی @MDvpnSECBot (7)
   - MTMVPN-121
-  - 🔰 @prrofile_purple (تلگرام) (25)
+  - 🔰 @prrofile_purple (تلگرام) (24)
   - '🐋Tel: @pPal03🐋Join🐋'
   - '🐋Tel: @pPal03🐋Join🐋 (2)'
   - All Operators @MaSTeRSeRVeR1 (18)
@@ -71497,13 +71343,13 @@ proxy-groups:
   - '@proxy_online_net (83)'
   - '@Webshecan-mci2'
   - '@NexGozar | 8 (9)'
-  - '@FarazV2ray (31)'
+  - '@FarazV2ray (32)'
   - 'Telegram : @BinexTiFy 🇩🇪 (9)'
   - '@monix_shop8 🔥 (4)'
   - '@B2Hub (31)'
   - '@TEHRANARGO کانال تلگرام 🕊️ (3)'
   - All Operators @MaSTeRSeRVeR1 (19)
-  - '@FarazV2ray (32)'
+  - '@FarazV2ray (33)'
   - '@v2ray_configs_pools (7)'
   - 🇫🇮139905 | ⚡️Telegram = t.me/SOSkeyNET
   - '[🇹🇷]t.me/v2ray_configs_pools (2)'
@@ -71578,7 +71424,7 @@ proxy-groups:
   - TELEGRAM-leviconfigs?ed=2560&security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=ptr.cyberbear.io&fp=chrome&type=ws&allowInsecure=0&sni=ptr.cyberbear.io#@leviconfigs🪐-19
   - ✅  @vistav2ray کانال ما ✅ (27)
   - 🇳🇱139846 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (26)
+  - 🔰 @prrofile_purple (تلگرام) (25)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (3)
   - '@WebShecan-27Mordad-Night'
   - 🇹🇷@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو
@@ -71589,7 +71435,7 @@ proxy-groups:
   - '@hopev2ray💟'
   - '@Net2ray 🇩🇪'
   - '@v2rayng3 (25)'
-  - 🔰 @prrofile_purple (تلگرام) (27)
+  - 🔰 @prrofile_purple (تلگرام) (26)
   - '@EXPRESSVPN_420'
   - '@Net2ray ⭐️'
   - '@Selinc (8)'
@@ -71606,7 +71452,7 @@ proxy-groups:
   - '@NexGozar | 11 (6)'
   - '@ConfigV2RayNG (76)'
   - '@NexGozar | 2 (5)'
-  - 🔰 @prrofile_purple (تلگرام) (28)
+  - 🔰 @prrofile_purple (تلگرام) (27)
   - '@ConfigV2RayNG (77)'
   - '@NexGozar | 6 (5)'
   - '@prrofile_purple | ViP ⚡ (11)'
@@ -71686,7 +71532,7 @@ proxy-groups:
   - '@ConfigV2RayNG (78)'
   - '@NexGozar | 9 (8)'
   - '@meliproxyy (86)'
-  - '@FarazV2ray (33)'
+  - '@FarazV2ray (34)'
   - '@V2rayNPVTConfig (26)'
   - '@V2raySaman (31)'
   - '@appsooner کانال تلگرام 🕊️ (28)'
@@ -71832,13 +71678,13 @@ proxy-groups:
   - '@leviconfigs🪐-23'
   - '@leviconfigs🪐-4 (6)'
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (4)
-  - 🔰 @prrofile_purple (تلگرام) (29)
+  - 🔰 @prrofile_purple (تلگرام) (28)
   - 🔺@DemonVpn🔻 (5)
   - '@TanhaNet⭐️'
   - '@WallWeb Acqua 🇨🇦-IP (2)'
   - '@WallWeb Acqua 🇨🇦 (2)'
   - Channel:@v2rayng3 (7)
-  - 🔰 @prrofile_purple (تلگرام) (30)
+  - 🔰 @prrofile_purple (تلگرام) (29)
   - '@AZARBAYJB1🧐 4'
   - All Operators @MaSTeRSeRVeR1 (22)
   - '@UnboundWave (2)'
@@ -71996,7 +71842,7 @@ proxy-groups:
   - '@Tarkshodeh 🇷🇴 (8)'
   - 🔺@DemonVpn🔻+Hamrah+Aval (2)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (5)
-  - 🔰 @prrofile_purple (تلگرام) (31)
+  - 🔰 @prrofile_purple (تلگرام) (30)
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (6)
   - awlix_ir
   - All Operators @MaSTeRSeRVeR1 (24)
@@ -72043,10 +71889,10 @@ proxy-groups:
   - '[21613] - Telegram : @V2All'
   - '[🇮🇷]t.me/ConfigsHub'
   - 🇮🇷248357 | ⚡️Telegram = t.me/SOSkeyNET
-  - 🔰 @prrofile_purple (تلگرام) (32)
+  - 🔰 @prrofile_purple (تلگرام) (31)
   - 🔵@chillguy_vpn (29)
   - '@V2rayNPVTConfig (28)'
-  - 🔰 @prrofile_purple (تلگرام) (33)
+  - 🔰 @prrofile_purple (تلگرام) (32)
   - MTMVPN-3015
   - AdamBarfi-httpupgrade
   - AdamBarfi-ws
@@ -72067,7 +71913,7 @@ proxy-groups:
   - '@V2ray_confiig (90)'
   - '@B2Hub (34)'
   - '@ConfigV2RayNG (83)'
-  - '@FarazV2ray (34)'
+  - '@FarazV2ray (35)'
   - '@MigMigVPNSHOP (21)'
   - '@NexGozar | 1 (7)'
   - '@NexGozar | 2 (7)'
@@ -72082,8 +71928,8 @@ proxy-groups:
   - t.me%2v2ray_configs_pools 🌽
   - 🇹🇷@FreakConfig
   - '@proxy_online_net (95)'
+  - 🔰 @prrofile_purple (تلگرام) (33)
   - 🔰 @prrofile_purple (تلگرام) (34)
-  - 🔰 @prrofile_purple (تلگرام) (35)
   - '@leviconfigs🪐-2 (6)'
   - '@leviconfigs🪐-5 (4)'
   - '@leviconfigs🪐-9 (4)'
@@ -72291,7 +72137,7 @@ proxy-groups:
   - MTMVPN-115
   - MTMVPN-150
   - '@appsooner کانال تلگرام 🕊️ (37)'
-  - '@FarazV2ray (35)'
+  - '@FarazV2ray (36)'
   - '@V2raySamanbot (16)'
   - Telegram 👉🏼 @planB_net  • 01 (13)
   - MTMVPN-108 (2)
@@ -72307,7 +72153,7 @@ proxy-groups:
   - MTMVPN-70
   - MTMVPN-103 (2)
   - MTMVPN-27
-  - '@FarazV2ray (36)'
+  - '@FarazV2ray (37)'
   - '@V2raySaman (33)'
   - '@v2ray313 کانالمون 🍕 (2)'
   - MTMVPN-10
@@ -72319,7 +72165,7 @@ proxy-groups:
   - '[19612] - Telegram : @configraygan'
   - '@appsooner کانال تلگرام 🕊️ (38)'
   - Telegram 👉🏼 @planB_net  • 06 (9)
-  - '@FarazV2ray (37)'
+  - '@FarazV2ray (38)'
   - '@MTMVPN-59'
   - '@V2raySamanbot (17)'
   - '@v2ray313 کانالمون 🍖'
@@ -72547,10 +72393,10 @@ proxy-groups:
   - '[186882]'
   - '@confiig_hub (24)'
   - AZARBAEJAB1@ (2)
+  - 🔰 @prrofile_purple (تلگرام) (35)
   - 🔰 @prrofile_purple (تلگرام) (36)
   - 🔰 @prrofile_purple (تلگرام) (37)
   - 🔰 @prrofile_purple (تلگرام) (38)
-  - 🔰 @prrofile_purple (تلگرام) (39)
   - '@meliproxyy (105)'
   - '@meliproxyy (106)'
   - '@meliproxyy (107)'
@@ -72688,7 +72534,7 @@ proxy-groups:
   - '@bored_vpn (12)'
   - '😇Tel: @pPal03😇'
   - '😇Tel: @pPal03😇 (2)'
-  - 🔰 @prrofile_purple (تلگرام) (40)
+  - 🔰 @prrofile_purple (تلگرام) (39)
   - '@confiig_hub (25)'
   - 🇺🇸139736 | ⚡️Telegram = t.me/SOSkeyNET
   - ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420 (8)
@@ -72716,7 +72562,7 @@ proxy-groups:
   - '@Tarkshodeh 🇺🇲 (35)'
   - '@hopev2ray💚 (5)'
   - Telegram:@v2rayng3 (36)
-  - 🔰 @prrofile_purple (تلگرام) (41)
+  - 🔰 @prrofile_purple (تلگرام) (40)
   - 🇺🇸139822 | ⚡️Telegram = t.me/SOSkeyNET
   - 🇩🇪 𝐃𝐄² @Fear_Config (3)
   - 🇺🇸139899 | ⚡️Telegram = t.me/SOSkeyNET
@@ -72736,7 +72582,7 @@ proxy-groups:
   - '@hopev2ray🤍 (8)'
   - '@i10VPN⁶ (3)'
   - '@i10VPN⁸ (2)'
-  - 🔰 @prrofile_purple (تلگرام) (42)
+  - 🔰 @prrofile_purple (تلگرام) (41)
   - '@iTV2RAY+/+MTN (5)'
   - '@leviconfigs🪐-12 (6)'
   - '@leviconfigs🪐-16 (4)'
@@ -72780,7 +72626,7 @@ proxy-groups:
   - '@NexGozar | 9 (11)'
   - ⚡️ @Nap_v2ray 🇮🇩
   - '@hopev2ray❤️ (4)'
-  - 🔰 @prrofile_purple (تلگرام) (43)
+  - 🔰 @prrofile_purple (تلگرام) (42)
   - '@KAFING_2 (23)'
   - '@KAFING_2 (24)'
   - '@KAFING_2 (25)'
@@ -72854,7 +72700,7 @@ proxy-groups:
   - '@v2raybaaz (7)'
   - YFZ 768 @Outline_Vpn
   - Tel-@AZARBAYJAB1🍶 5
-  - 🔰 @prrofile_purple (تلگرام) (44)
+  - 🔰 @prrofile_purple (تلگرام) (43)
   - 🇸🇦 Join+Telegram:@Farah_VPN 🇸🇦
   - '@IRAN_V2RAY1 (10)'
   - '@ICV2RAY (24)'
@@ -72978,7 +72824,7 @@ proxy-groups:
   - '@prrofile_purple | 𝗙𝗮𝗦𝗧 💚 (29)'
   - Chanel:@v2rayng3
   - '[173950]'
-  - 🔰 @prrofile_purple (تلگرام) (45)
+  - 🔰 @prrofile_purple (تلگرام) (44)
   - Channel:@v2rayng3 (9)
   - '@Tarkshodeh 🇿🇼 (13)'
   - '@hopev2ray💕 (8)'
@@ -73145,7 +72991,7 @@ proxy-groups:
   - '@meliproxyy (114)'
   - MTMVPN-241
   - '@ConfigV2RayNG (101)'
-  - '@FarazV2ray (38)'
+  - '@FarazV2ray (39)'
   - '@V2rayNPVTConfig (40)'
   - '@V2raySaman (35)'
   - '@meliproxyy (115)'
@@ -73195,7 +73041,7 @@ proxy-groups:
   - 🇫🇷139756 | ⚡️Telegram = t.me/SOSkeyNET
   - TELEGRAM-leviconfigs?ed=2560&security=tls&encryption=none&insecure=0&host=chopin.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=chopin.adaspoloandco.com#@leviconfigs🪐-22
   - '@leviconfigs🪐-7 (6)'
-  - 🔰 @prrofile_purple (تلگرام) (46)
+  - 🔰 @prrofile_purple (تلگرام) (45)
   - Telegram:@v2rayng3 (43)
   - 'TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=momi.clinickazadi.ir&fp=chrome&type=ws&allowInsecure=0&sni=momi.clinickazadi.ir#[19527]
     - Telegram : @configraygan'
@@ -73480,9 +73326,15 @@ proxy-groups:
   - 'سرورها به ترتیب خلوت بودن از بالا به پایین مرتب شده اند:'
   - '@Everyday_VPN | 01 🇩🇪⚡️'
   - 美国+CloudFlare节点
-  - 美国+Muskingum+College
   - 美国+CloudFlare节点 (2)
-  - 美国+V2CROSS.COM
+  - 美国+CloudFlare节点 (3)
+  - 美国+CloudFlare节点 (4)
+  - 美国+CloudFlare节点 (5)
+  - 英国+V2CROSS.COM
+  - 美国+CloudFlare节点 (6)
+  - 美国+CloudFlare节点 (7)
+  - 美国+CloudFlare节点 (8)
+  - 美国+Muskingum+College
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
@@ -73562,96 +73414,35 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2'
   - '🇳🇱 荷兰 | NLD #3'
   - TW_speednode_0026
-  - 🇨🇦[www.v2nodes.com] vless-CA-1... (2)
-  - 🇸🇬[www.v2nodes.com] vless-SG
-  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1 (2)'
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇳🇱NL_1|2.0MB/s
-  - 🇬🇧[www.v2nodes.com] vless-GB-1...
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2 (2)'
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #3'
-  - 🏳[www.v2nodes.com] vless- (2)
-  - '🇨🇳 CN_231 #1'
-  - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1... (2)
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇸🇪[www.v2nodes.com] vless-SE-1... (2)
-  - '🇸🇪 瑞典 | SWE #3'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - '🏳[www.v2nodes.com] vless- #2'
-  - '🇩🇪 德国 | DEU #3'
-  - 🇺🇸US_3|1.1MB/s
-  - 🇺🇸US_14|1.8MB/s
-  - 🇨🇭CH_2|2.9MB/s
-  - 🇨🇭CH_3|1.3MB/s
-  - 🇩🇪DE_13|1.5MB/s
-  - 🇩🇪DE_14|1.2MB/s
-  - 🇪🇸ES_3|1.7MB/s
-  - 🇪🇸ES_7|1.5MB/s
-  - 🇳🇱NL_2|1.0MB/s (2)
-  - 🇳🇱NL_3|1.7MB/s
-  - 🇮🇹IT_8|2.0MB/s
-  - 🇪🇸ES_5|2.6MB/s
-  - 🇸🇪SE_5|1.7MB/s
-  - 🇺🇸US_16|1.2MB/s
-  - 🇨🇭CH_7|1.4MB/s
-  - 🇳🇱NL_4|2.0MB/s
-  - 🇺🇸US_18|2.0MB/s
-  - 🇨🇭CH_8|1.1MB/s
-  - 🇩🇪DE_29|1.7MB/s
-  - 🇳🇱NL_5|2.3MB/s
-  - 🇺🇸US_20|1.0MB/s
-  - 🇳🇱NL_6|1.2MB/s
-  - 🇮🇹IT_9|1.7MB/s
-  - 🇺🇸US_21|1.4MB/s
-  - 🇩🇪DE_31|2.0MB/s
-  - '🇦🇱 AL_189 #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - '🇨🇦 加拿大 | CAN #2'
-  - '🇨🇦 加拿大 | CAN #4'
-  - '🇨🇦 加拿大 | CAN #6'
-  - '🇩🇪 德国 | DEU #10'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇮🇹 意大利 | ITA #2'
-  - '🇲🇽 墨西哥 | MEX #1'
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #9'
-  - '🇺🇸 美国 | USA #13'
-  - '🇺🇸 美国 | USA #14'
-  - '🇺🇸 美国 | USA #19'
-  - 🇧🇪 比利时 | BEL
+  - 🇦🇱 AL_37
   - 🇨🇦 加拿大 | CAN
   - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU (2)
   - 🇩🇪 德国 | DEU (3)
-  - 🇩🇪 德国 | DEU (4)
-  - 🇪🇪 爱沙尼亚 | EST
   - 🇬🇧 英国 | GBR
-  - 🇬🇧 英国 | GBR (2)
   - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG (2)
+  - 🇭🇰 香港 | HKG (3)
+  - 🇭🇰 香港 | HKG (4)
   - 🇮🇹 意大利 | ITA
-  - 🇮🇹 意大利 | ITA (2)
+  - 🇯🇵 日本 | JPN
+  - 🇰🇷 韩国 | KOR
+  - 🇱🇹 立陶宛 | LTU
   - 🇲🇾 马来西亚 | MYS
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD (2)
   - 🇳🇱 荷兰 | NLD (3)
-  - 🇳🇱 荷兰 | NLD (4)
   - 🇸🇪 瑞典 | SWE
+  - 🇸🇬 新加坡 | SGP
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA (2)
   - 🇺🇸 美国 | USA (3)
-  - https://t.me/ForceRunVPN-🇦🇹-Vienna-562ms-Aeza Group LLC
-  - https://t.me/ForceRunVPN-🇪🇸-Valencia-589ms-GTHost
-  - https://t.me/ForceRunVPN-🏁-694ms-Unknown
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-816ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-826ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-831ms-Datacamp Limited
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-848ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-864ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-869ms-FDCservers.net
-  - https://t.me/ForceRunVPN-🇸🇬-Singapore-872ms-FDCservers.net
+  - 🇺🇸 美国 | USA (4)
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-660ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-663ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-664ms-Datacamp Limited
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-721ms-FDCservers.net
+  - https://t.me/ForceRunVPN-🇸🇬-Singapore-722ms-FDCservers.net
 rules:
 - MATCH,🌍 Прокси
